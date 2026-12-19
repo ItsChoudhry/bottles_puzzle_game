@@ -41,6 +41,10 @@ import { LevelSelect } from './ui/LevelSelect';
 import { MainMenu } from './ui/MainMenu';
 import { PlayScreen } from './ui/PlayScreen';
 import { SettingsModal } from './ui/SettingsModal';
+import { WelcomeSyncModal } from './ui/WelcomeSyncModal';
+
+const WELCOME_SYNC_DISMISSED_KEY = 'bottles_welcome_sync_dismissed';
+const SYNC_ENABLED = import.meta.env.VITE_SYNC_ENABLED === 'true';
 
 type Screen =
   | { name: 'menu' }
@@ -64,6 +68,8 @@ export function App() {
   const [syncStatus, setSyncStatus] = useState<SyncStatus>('idle');
   const [syncMessage, setSyncMessage] = useState<string | null>(null);
   const [authUser, setAuthUser] = useState<AuthUser | null>(null);
+  const [welcomeSyncOpen, setWelcomeSyncOpen] = useState(false);
+  const [welcomeSyncBusy, setWelcomeSyncBusy] = useState(false);
 
   const attemptCounterRef = useRef(0);
   const profileRef = useRef(profile);
@@ -260,34 +266,55 @@ export function App() {
     [applySyncedProfile, authUser, performAccountSync],
   );
 
+  const dismissWelcomeSync = useCallback(() => {
+    setWelcomeSyncOpen(false);
+    try {
+      window.localStorage.setItem(WELCOME_SYNC_DISMISSED_KEY, '1');
+    } catch {
+      // Ignore storage access errors
+    }
+  }, []);
+
   const handleRegister = useCallback(
     async (name: string, pin: string) => {
-      const user = await registerAccount(name, pin);
-      setAuthUser(user);
-      const next = {
-        ...profileRef.current,
-        name: user.displayName,
-        settings: { ...profileRef.current.settings, profileName: user.displayName },
-      };
-      setProfile(saveLocalProfile(next));
-      await performAccountSync(user, next);
+      setWelcomeSyncBusy(true);
+      try {
+        const user = await registerAccount(name, pin);
+        setAuthUser(user);
+        const next = {
+          ...profileRef.current,
+          name: user.displayName,
+          settings: { ...profileRef.current.settings, profileName: user.displayName },
+        };
+        setProfile(saveLocalProfile(next));
+        await performAccountSync(user, next);
+        dismissWelcomeSync();
+      } finally {
+        setWelcomeSyncBusy(false);
+      }
     },
-    [performAccountSync],
+    [dismissWelcomeSync, performAccountSync],
   );
 
   const handleLogin = useCallback(
     async (name: string, pin: string) => {
-      const user = await loginAccount(name, pin);
-      setAuthUser(user);
-      const next = {
-        ...profileRef.current,
-        name: user.displayName,
-        settings: { ...profileRef.current.settings, profileName: user.displayName },
-      };
-      setProfile(saveLocalProfile(next));
-      await performAccountSync(user, next);
+      setWelcomeSyncBusy(true);
+      try {
+        const user = await loginAccount(name, pin);
+        setAuthUser(user);
+        const next = {
+          ...profileRef.current,
+          name: user.displayName,
+          settings: { ...profileRef.current.settings, profileName: user.displayName },
+        };
+        setProfile(saveLocalProfile(next));
+        await performAccountSync(user, next);
+        dismissWelcomeSync();
+      } finally {
+        setWelcomeSyncBusy(false);
+      }
     },
-    [performAccountSync],
+    [dismissWelcomeSync, performAccountSync],
   );
 
   const handleChangePin = useCallback(async (currentPin: string, newPin: string) => {
@@ -310,8 +337,23 @@ export function App() {
       if (me) {
         setAuthUser(me);
         await performAccountSync(me, profileRef.current);
-      } else if (profileRef.current.settings.profileName.trim()) {
-        await performSync(profileRef.current);
+      } else {
+        if (profileRef.current.settings.profileName.trim()) {
+          await performSync(profileRef.current);
+        }
+        if (SYNC_ENABLED) {
+          try {
+            const params = new URLSearchParams(window.location.search);
+            const isDebugOrPlay = params.has('debug') || params.has('play');
+            const dismissed =
+              window.localStorage.getItem(WELCOME_SYNC_DISMISSED_KEY) === '1';
+            if (!isDebugOrPlay && !dismissed) {
+              setWelcomeSyncOpen(true);
+            }
+          } catch {
+            // Ignore storage access errors
+          }
+        }
       }
     })();
     return () => {
@@ -406,13 +448,13 @@ export function App() {
           next = recordLevelSolved(prev, levelId, moves, elapsedMs);
         }
 
-        if (next.settings.profileName.trim()) {
+        if (authUser || next.settings.profileName.trim()) {
           void performSync(next);
         }
         return next;
       });
     },
-    [campaignSlots, performSync, screen, slotByKey, slotPosByKey],
+    [authUser, campaignSlots, performSync, screen, slotByKey, slotPosByKey],
   );
 
   const handleFailOutcome = useCallback(
@@ -434,7 +476,7 @@ export function App() {
 
           setProfile((prev) => {
             const next = recordSlotFail(prev, slot.key, varIdx, slot.seeds.length);
-            if (next.settings.profileName.trim()) {
+            if (authUser || next.settings.profileName.trim()) {
               void performSync(next);
             }
             return next;
@@ -463,7 +505,7 @@ export function App() {
         setScreen({ name: 'journey' });
       }
     },
-    [openPlay, performSync, screen, slotByKey],
+    [authUser, openPlay, performSync, screen, slotByKey],
   );
 
   const inProgressLabel = useMemo(() => {
@@ -665,6 +707,14 @@ export function App() {
           onClose={() => setSettingsOpen(false)}
         />
       ) : null}
+
+      <WelcomeSyncModal
+        open={welcomeSyncOpen && !settingsOpen && !authUser}
+        busy={welcomeSyncBusy}
+        onRegister={handleRegister}
+        onLogin={handleLogin}
+        onDismiss={dismissWelcomeSync}
+      />
     </div>
   );
 }
