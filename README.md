@@ -32,7 +32,7 @@ No ads, no coins, no energy timers, and no paywalls — just 359 handcrafted lev
 
 ## Deploying on a VPS (Docker Compose + Caddy HTTPS)
 
-Runs comfortably on a small VPS (512 MB–1 GB RAM) using the prebuilt image from GitHub Actions.
+Runs comfortably on a small VPS (512 MB–1 GB RAM) using the prebuilt image from GitHub Actions (`ghcr.io/itschoudhry/bottles_puzzle_game:latest`).
 
 1. Point a domain `A` record at your VPS IP (ports `80` and `443` open) and install Docker:
    ```bash
@@ -44,20 +44,54 @@ Runs comfortably on a small VPS (512 MB–1 GB RAM) using the prebuilt image fro
    cd bottles
    cp .env.example .env
    ```
-   Edit `.env` and set your `DOMAIN` (`APP_IMAGE` defaults to `ghcr.io/itschoudhry/bottles_puzzle_game:latest`):
-   ```env
-   DOMAIN=bottles.example.com
-   APP_IMAGE=ghcr.io/itschoudhry/bottles_puzzle_game:latest
-   ```
-3. Pull and start the app container (binds `127.0.0.1:8082` by default so it coexists cleanly with an existing reverse proxy on `:80`/`:443`):
+
+### Shared VPS (another app/Caddy already owns ports 80 & 443)
+
+Plain `docker compose up -d` starts **only** `bottles-app` (binding `127.0.0.1:8082` by default) so it never conflicts with an existing reverse proxy on `:80`/`:443`.
+
+1. Pull and start `bottles-app`:
    ```bash
    docker compose pull && docker compose up -d
    ```
-   *(On a dedicated single-app VPS with nothing else on `:80`/`:443`, start with the built-in Caddy HTTPS proxy instead: `docker compose --profile caddy up -d`.)*
-4. Verify the deployment:
+2. **One-time reverse proxy setup:**
+   - **Host Caddy/Nginx:** proxy `bottles.example.com` to `127.0.0.1:8082`.
+   - **Dockerized Caddy (from another Compose project):** find its network with `docker network ls`, create `docker-compose.override.yml` (gitignored) in this folder:
+     ```yaml
+     services:
+       app:
+         networks:
+           - default
+           - proxy
+
+     networks:
+       proxy:
+         external: true
+         name: <existing_caddy_network_name>
+     ```
+     Re-run `docker compose up -d`, then add this site block once to your existing `Caddyfile` and reload Caddy:
+     ```caddy
+     bottles.example.com {
+         encode zstd gzip
+         reverse_proxy bottles-app:8080 {
+             header_up X-Forwarded-Proto {scheme}
+             header_up X-Forwarded-Host {host}
+         }
+     }
+     ```
+3. Verify it's live:
    ```bash
    curl -s http://127.0.0.1:8082/api/v1/health
    ```
+
+After that one-time setup, future updates are just `docker compose pull && docker compose up -d`.
+
+### Standalone VPS (nothing else on ports 80 & 443)
+
+Set `DOMAIN=bottles.example.com` in `.env` and start with the built-in Caddy HTTPS profile:
+```bash
+docker compose --profile caddy pull && docker compose --profile caddy up -d
+curl -s https://bottles.example.com/api/v1/health
+```
 
 ### Updating, PIN Resets & Backups
 
