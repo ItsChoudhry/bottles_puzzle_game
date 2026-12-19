@@ -1,0 +1,41 @@
+# Extracted / local-only source data & runtime state
+data/extracted/
+data/runtime/
+deferred-levels/
+reference/
+web/public/audio/
+*.xapk
+
+# Local-only tooling, QA scripts, and internal design notes
+tools/
+scripts/
+docs/research/
+docs/mechanics/
+docs/contracts/
+docs/ux/
+docs/audio/
+docs/art/
+docs/qa/
+AGENTS.md
+MASTER_PROMPT.md
+RELEASE_1_1.md
+__pycache__/
+*.pyc
+
+# Rust & Node build artifacts
+target/
+node_modules/
+web/dist/
+web/src/wasm-pkg/
+*.tsbuildinfo
+
+# SQLite runtime files
+*.db
+*.db-wal
+*.db-shm
+
+# Local environment secrets
+.env
+
+# OS / editor noise
+.DS_Store

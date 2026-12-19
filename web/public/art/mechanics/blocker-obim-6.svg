@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 96" preserveAspectRatio="none" fill="none">
+  <!-- Chunky sculpted faceted terracotta collar around the lower bottle exterior -->
+  <path
+    d="M4 12 L10 30 L21 13 L31 28 L44 10 L58 24 L69 9 L84 18 L85 72 C84 86.5 73 94 44 94 C15 94 4 86.5 3 72 Z"
+    fill="#B97D57"
+  />
+  <!-- Left sculpted rock facet (warm highlight) -->
+  <path
+    d="M4.5 14 L10 31 L21 14.5 L28 32 L25 90 C11.5 88 5 81.5 4.2 71.5 Z"
+    fill="#DEAA82"
+    fill-opacity="0.54"
+  />
+  <!-- Center-front chisel bevel -->
+  <path
+    d="M31 29 L44 12 L56 26 L53 68 L34 74 L28 36 Z"
+    fill="#CE916B"
+    fill-opacity="0.62"
+  />
+  <!-- Right deep umber rock facet shadow -->
+  <path
+    d="M58 25 L69 10.5 L83 19 L83.8 71.5 C83 84.5 73.5 91.5 52 92.8 L56 32 Z"
+    fill="#6E3E26"
+    fill-opacity="0.48"
+  />
+  <!-- Top bevel highlight rim along jagged chunks -->
+  <path
+    d="M4 12 L10 30 L21 13 L31 28 L44 10 L58 24 L69 9 L84 18"
+    stroke="#F0CBB0"
+    stroke-width="2.2"
+    stroke-opacity="0.65"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Outer espresso ink silhouette -->
+  <path
+    d="M4 12 L10 30 L21 13 L31 28 L44 10 L58 24 L69 9 L84 18 L85 72 C84 86.5 73 94 44 94 C15 94 4 86.5 3 72 Z"
+    stroke="#241A29"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Bold faceted stone seams, fracture cracks & clay pits -->
+  <path
+    d="M21 14 L27 42 L20 68 L26 88 M58 25 L54 52 L61 73 L55 89 M31 30 L34 71 L51 66 M8 56 L19 63 M66 49 L79 44"
+    stroke="#241A29"
+    stroke-width="1.9"
+    stroke-opacity="0.72"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="44" cy="48" r="2.4" fill="#6E3E26" fill-opacity="0.52" />
+  <circle cx="15" cy="44" r="1.9" fill="#FAF4EA" fill-opacity="0.45" />
+  <circle cx="71" cy="61" r="2.1" fill="#6E3E26" fill-opacity="0.48" />
+</svg>

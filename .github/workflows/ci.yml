@@ -1,0 +1,92 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  rust:
+    name: Rust Engine & Server Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.93
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - name: Test sort-engine
+        run: cargo test -p sort-engine --release --locked
+      - name: Test sort-server (API & SQLite)
+        run: cargo test -p sort-server --locked
+      - name: Build WASM target
+        run: cargo build -p sort-engine --target wasm32-unknown-unknown --release --locked
+
+  web:
+    name: Web Tests & Production Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.93
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - name: Install wasm-bindgen-cli
+        run: cargo install --locked wasm-bindgen-cli --version 0.2.130
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install web dependencies
+        run: npm --prefix web ci
+      - name: Build WASM bindings
+        run: |
+          cargo build -p sort-engine --target wasm32-unknown-unknown --release --locked
+          mkdir -p web/src/wasm-pkg
+          wasm-bindgen target/wasm32-unknown-unknown/release/sort_engine.wasm --target web --out-dir web/src/wasm-pkg
+      - name: Run Vitest
+        run: npm --prefix web test
+      - name: Build static web bundle
+        run: npm --prefix web run build
+      - name: Build VPS sync-enabled web bundle
+        env:
+          VITE_SYNC_ENABLED: "true"
+        run: npm --prefix web run build
+
+  docker:
+    name: Build & Publish Docker Image
+    runs-on: ubuntu-latest
+    needs: [rust, web]
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Log in to GitHub Container Registry
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Extract image metadata
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ghcr.io/${{ github.repository }}
+          tags: |
+            type=raw,value=latest,enable={{is_default_branch}}
+            type=sha,prefix=sha-
+      - name: Build and push image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

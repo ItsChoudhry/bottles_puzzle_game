@@ -1,0 +1,6879 @@
+{
+  "description": "Merged campaign play order with tall-flask puzzles interleaved by difficulty.",
+  "method": {
+    "difficulty": "mean percentile rank of filled liquid units and colour count",
+    "smoothingWindow": 15,
+    "minGap": 3
+  },
+  "counts": {
+    "total": 359,
+    "campaign": 299,
+    "daily": 60
+  },
+  "slots": [
+    {
+      "key": "1",
+      "source": "campaign",
+      "originalIndex": 1,
+      "seeds": [
+        "magicsort_magicsort1_difficulty1-1",
+        "magicsort_magicsort2_difficulty1-1",
+        "magicsort_magicsort3_difficulty1-1",
+        "magicsort_magicsort4_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": true,
+      "size": 4,
+      "colours": 1,
+      "difficulty": 0.0,
+      "number": 1
+    },
+    {
+      "key": "2",
+      "source": "campaign",
+      "originalIndex": 2,
+      "seeds": [
+        "magicsort_magicsort2_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": true,
+      "size": 8,
+      "colours": 2,
+      "difficulty": 0.0028,
+      "number": 2
+    },
+    {
+      "key": "3",
+      "source": "campaign",
+      "originalIndex": 3,
+      "seeds": [
+        "magicsort_magicsort3_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": true,
+      "size": 12,
+      "colours": 3,
+      "difficulty": 0.0147,
+      "number": 3
+    },
+    {
+      "key": "4",
+      "source": "campaign",
+      "originalIndex": 4,
+      "seeds": [
+        "magicsort_magicsort4_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": true,
+      "size": 12,
+      "colours": 3,
+      "difficulty": 0.0147,
+      "number": 4
+    },
+    {
+      "key": "5",
+      "source": "campaign",
+      "originalIndex": 5,
+      "seeds": [
+        "v3magicsort_v3magicsort5_difficulty1-5",
+        "v3magicsort_v3magicsort5_difficulty1-4",
+        "v3magicsort_v3magicsort5_difficulty1-3",
+        "v3magicsort_v3magicsort5_difficulty1-2",
+        "v3magicsort_v3magicsort5_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 16,
+      "colours": 4,
+      "difficulty": 0.0426,
+      "number": 5
+    },
+    {
+      "key": "6",
+      "source": "campaign",
+      "originalIndex": 6,
+      "seeds": [
+        "v3magicsort_v3magicsort6_difficulty1-5",
+        "v3magicsort_v3magicsort6_difficulty1-4",
+        "v3magicsort_v3magicsort6_difficulty1-3",
+        "v3magicsort_v3magicsort6_difficulty1-2",
+        "v3magicsort_v3magicsort6_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 20,
+      "colours": 5,
+      "difficulty": 0.081,
+      "number": 6
+    },
+    {
+      "key": "7",
+      "source": "campaign",
+      "originalIndex": 7,
+      "seeds": [
+        "v3magicsort_v3magicsort7_difficulty1-3",
+        "v3magicsort_v3magicsort7_difficulty1-5",
+        "v3magicsort_v3magicsort7_difficulty1-4",
+        "v3magicsort_v3magicsort7_difficulty1-1",
+        "v3magicsort_v3magicsort7_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 24,
+      "colours": 6,
+      "difficulty": 0.1075,
+      "number": 7
+    },
+    {
+      "key": "8",
+      "source": "campaign",
+      "originalIndex": 8,
+      "seeds": [
+        "v3magicsort_v3magicsort8_difficulty1-14",
+        "v3magicsort_v3magicsort8_difficulty1-11",
+        "v3magicsort_v3magicsort8_difficulty1-13",
+        "v3magicsort_v3magicsort8_difficulty1-12",
+        "v3magicsort_v3magicsort8_difficulty1-15"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 24,
+      "colours": 6,
+      "difficulty": 0.1075,
+      "number": 8
+    },
+    {
+      "key": "9",
+      "source": "campaign",
+      "originalIndex": 9,
+      "seeds": [
+        "v3magicsort_v3magicsort9_difficulty1-15",
+        "v3magicsort_v3magicsort9_difficulty1-11",
+        "v3magicsort_v3magicsort9_difficulty1-12",
+        "v3magicsort_v3magicsort9_difficulty1-13",
+        "v3magicsort_v3magicsort9_difficulty1-14"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 24,
+      "colours": 6,
+      "difficulty": 0.1075,
+      "number": 9
+    },
+    {
+      "key": "10",
+      "source": "campaign",
+      "originalIndex": 10,
+      "seeds": [
+        "paywallms_paywallms10_difficulty1-11",
+        "paywallms_paywallms10_difficulty1-15",
+        "paywallms_paywallms10_difficulty1-14",
+        "paywallms_paywallms10_difficulty1-13",
+        "paywallms_paywallms10_difficulty1-12"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 10
+    },
+    {
+      "key": "11",
+      "source": "campaign",
+      "originalIndex": 11,
+      "seeds": [
+        "iapmagicsort_iapmagicsort11_difficulty1-13",
+        "iapmagicsort_iapmagicsort11_difficulty1-12",
+        "iapmagicsort_iapmagicsort11_difficulty1-11",
+        "iapmagicsort_iapmagicsort11_difficulty1-10",
+        "iapmagicsort_iapmagicsort11_difficulty1-8"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 11
+    },
+    {
+      "key": "12",
+      "source": "campaign",
+      "originalIndex": 12,
+      "seeds": [
+        "v3magicsort_v3magicsort12_difficulty1-5",
+        "v3magicsort_v3magicsort12_difficulty1-4",
+        "v3magicsort_v3magicsort12_difficulty1-1",
+        "v3magicsort_v3magicsort12_difficulty1-2",
+        "v3magicsort_v3magicsort12_difficulty1-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 12
+    },
+    {
+      "key": "d0",
+      "source": "daily",
+      "dailyLabel": "Daily tutorial",
+      "seeds": [
+        "daily_daily16_difficulty1-10"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": true,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 13
+    },
+    {
+      "key": "13",
+      "source": "campaign",
+      "originalIndex": 13,
+      "seeds": [
+        "iapmagicsort_iapmagicsort13_difficulty1-11",
+        "iapmagicsort_iapmagicsort13_difficulty1-12",
+        "iapmagicsort_iapmagicsort13_difficulty1-10",
+        "iapmagicsort_iapmagicsort13_difficulty1-9",
+        "iapmagicsort_iapmagicsort13_difficulty1-8"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 14
+    },
+    {
+      "key": "14",
+      "source": "campaign",
+      "originalIndex": 14,
+      "seeds": [
+        "v3magicsort_v3magicsort14_difficulty2-6",
+        "v3magicsort_v3magicsort14_difficulty2-8",
+        "v3magicsort_v3magicsort14_difficulty2-7",
+        "v3magicsort_v3magicsort14_difficulty2-9",
+        "v3magicsort_v3magicsort14_difficulty2-10"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 15
+    },
+    {
+      "key": "15",
+      "source": "campaign",
+      "originalIndex": 15,
+      "seeds": [
+        "v3magicsort_v3magicsort15_difficulty1-4",
+        "v3magicsort_v3magicsort15_difficulty1-3",
+        "v3magicsort_v3magicsort15_difficulty1-2",
+        "v3magicsort_v3magicsort15_difficulty1-5",
+        "v3magicsort_v3magicsort15_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 16
+    },
+    {
+      "key": "p1",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 1",
+      "seeds": [
+        "daily_daily108_difficulty4-5",
+        "daily_daily108_difficulty4-4",
+        "daily_daily108_difficulty4-3",
+        "daily_daily108_difficulty4-2",
+        "daily_daily108_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 17
+    },
+    {
+      "key": "16",
+      "source": "campaign",
+      "originalIndex": 16,
+      "seeds": [
+        "v3magicsort_v3magicsort16_difficulty1-5",
+        "v3magicsort_v3magicsort16_difficulty1-4",
+        "v3magicsort_v3magicsort16_difficulty1-2",
+        "v3magicsort_v3magicsort16_difficulty1-3",
+        "v3magicsort_v3magicsort16_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 18
+    },
+    {
+      "key": "17",
+      "source": "campaign",
+      "originalIndex": 17,
+      "seeds": [
+        "v3magicsort_v3magicsort17_difficulty1-3",
+        "v3magicsort_v3magicsort17_difficulty1-4",
+        "v3magicsort_v3magicsort17_difficulty2-5",
+        "v3magicsort_v3magicsort17_difficulty1-1",
+        "v3magicsort_v3magicsort17_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 19
+    },
+    {
+      "key": "18",
+      "source": "campaign",
+      "originalIndex": 18,
+      "seeds": [
+        "iapmagicsort_iapmagicsort18_difficulty1-10",
+        "iapmagicsort_iapmagicsort18_difficulty1-9",
+        "iapmagicsort_iapmagicsort18_difficulty1-8",
+        "iapmagicsort_iapmagicsort18_difficulty1-7",
+        "iapmagicsort_iapmagicsort18_difficulty2-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 20
+    },
+    {
+      "key": "19",
+      "source": "campaign",
+      "originalIndex": 19,
+      "seeds": [
+        "paywallms_paywallms19_difficulty2-14",
+        "paywallms_paywallms19_difficulty2-15",
+        "paywallms_paywallms19_difficulty2-12",
+        "paywallms_paywallms19_difficulty2-13",
+        "paywallms_paywallms19_difficulty2-11"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 21
+    },
+    {
+      "key": "p11",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 11",
+      "seeds": [
+        "daily_daily111_difficulty4-5",
+        "daily_daily111_difficulty4-4",
+        "daily_daily111_difficulty4-3",
+        "daily_daily111_difficulty4-2",
+        "daily_daily111_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 22
+    },
+    {
+      "key": "20",
+      "source": "campaign",
+      "originalIndex": 20,
+      "seeds": [
+        "v3magicsort_v3magicsort20_difficulty1-5",
+        "v3magicsort_v3magicsort20_difficulty1-3",
+        "v3magicsort_v3magicsort20_difficulty1-4",
+        "v3magicsort_v3magicsort20_difficulty1-1",
+        "v3magicsort_v3magicsort20_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 20,
+      "colours": 5,
+      "difficulty": 0.081,
+      "number": 23
+    },
+    {
+      "key": "21",
+      "source": "campaign",
+      "originalIndex": 21,
+      "seeds": [
+        "v3magicsort_v3magicsort21_difficulty1-7",
+        "v3magicsort_v3magicsort21_difficulty2-6",
+        "v3magicsort_v3magicsort21_difficulty2-10",
+        "v3magicsort_v3magicsort21_difficulty1-8",
+        "v3magicsort_v3magicsort21_difficulty1-9"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 24,
+      "colours": 6,
+      "difficulty": 0.1075,
+      "number": 24
+    },
+    {
+      "key": "22",
+      "source": "campaign",
+      "originalIndex": 22,
+      "seeds": [
+        "v3magicsort_v3magicsort22_difficulty1-1",
+        "v3magicsort_v3magicsort22_difficulty1-5",
+        "v3magicsort_v3magicsort22_difficulty1-3",
+        "v3magicsort_v3magicsort22_difficulty1-4",
+        "v3magicsort_v3magicsort22_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 25
+    },
+    {
+      "key": "23",
+      "source": "campaign",
+      "originalIndex": 23,
+      "seeds": [
+        "paywallms_paywallms23_difficulty1-5",
+        "paywallms_paywallms23_difficulty1-4",
+        "paywallms_paywallms23_difficulty1-3",
+        "paywallms_paywallms23_difficulty1-2",
+        "paywallms_paywallms23_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 26
+    },
+    {
+      "key": "24",
+      "source": "campaign",
+      "originalIndex": 24,
+      "seeds": [
+        "v3magicsort_v3magicsort24_difficulty2-5",
+        "v3magicsort_v3magicsort24_difficulty2-4",
+        "v3magicsort_v3magicsort24_difficulty2-1",
+        "v3magicsort_v3magicsort24_difficulty2-3",
+        "v3magicsort_v3magicsort24_difficulty2-2"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 27
+    },
+    {
+      "key": "25",
+      "source": "campaign",
+      "originalIndex": 25,
+      "seeds": [
+        "v3magicsort_v3magicsort25_difficulty2-3",
+        "v3magicsort_v3magicsort25_difficulty1-5",
+        "v3magicsort_v3magicsort25_difficulty1-4",
+        "v3magicsort_v3magicsort25_difficulty1-2",
+        "v3magicsort_v3magicsort25_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 28
+    },
+    {
+      "key": "26",
+      "source": "campaign",
+      "originalIndex": 26,
+      "seeds": [
+        "iapmagicsort_iapmagicsort26_difficulty2-5",
+        "iapmagicsort_iapmagicsort26_difficulty1-4",
+        "iapmagicsort_iapmagicsort26_difficulty1-3",
+        "iapmagicsort_iapmagicsort26_difficulty1-2",
+        "iapmagicsort_iapmagicsort26_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 29
+    },
+    {
+      "key": "27",
+      "source": "campaign",
+      "originalIndex": 27,
+      "seeds": [
+        "iapmagicsort_iapmagicsort27_difficulty1-10",
+        "iapmagicsort_iapmagicsort27_difficulty1-9",
+        "iapmagicsort_iapmagicsort27_difficulty1-8",
+        "iapmagicsort_iapmagicsort27_difficulty1-7",
+        "iapmagicsort_iapmagicsort27_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 30
+    },
+    {
+      "key": "p15",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 15",
+      "seeds": [
+        "daily_daily102_difficulty4-5",
+        "daily_daily102_difficulty4-4",
+        "daily_daily102_difficulty4-3",
+        "daily_daily102_difficulty4-2",
+        "daily_daily102_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 31
+    },
+    {
+      "key": "28",
+      "source": "campaign",
+      "originalIndex": 28,
+      "seeds": [
+        "v3magicsort_v3magicsort28_difficulty2-5",
+        "v3magicsort_v3magicsort28_difficulty2-4",
+        "v3magicsort_v3magicsort28_difficulty2-1",
+        "v3magicsort_v3magicsort28_difficulty2-3",
+        "v3magicsort_v3magicsort28_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 32
+    },
+    {
+      "key": "29",
+      "source": "campaign",
+      "originalIndex": 29,
+      "seeds": [
+        "v2paywallms_v2paywallms29_difficulty4-3",
+        "v2paywallms_v2paywallms29_difficulty3-2",
+        "v2paywallms_v2paywallms29_difficulty4-4",
+        "v2paywallms_v2paywallms29_difficulty4-1",
+        "v2paywallms_v2paywallms29_difficulty4-5"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 33
+    },
+    {
+      "key": "30",
+      "source": "campaign",
+      "originalIndex": 30,
+      "seeds": [
+        "iapmagicsort_iapmagicsort30_difficulty1-5",
+        "iapmagicsort_iapmagicsort30_difficulty1-3",
+        "iapmagicsort_iapmagicsort30_difficulty1-2",
+        "iapmagicsort_iapmagicsort30_difficulty1-4",
+        "iapmagicsort_iapmagicsort30_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 34
+    },
+    {
+      "key": "31",
+      "source": "campaign",
+      "originalIndex": 31,
+      "seeds": [
+        "v2paywallms_v2paywallms31_difficulty1-3",
+        "v2paywallms_v2paywallms31_difficulty1-5",
+        "v2paywallms_v2paywallms31_difficulty1-2",
+        "v2paywallms_v2paywallms31_difficulty1-4",
+        "v2paywallms_v2paywallms31_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 35
+    },
+    {
+      "key": "32",
+      "source": "campaign",
+      "originalIndex": 32,
+      "seeds": [
+        "iapmagicsort_iapmagicsort32_difficulty1-10",
+        "iapmagicsort_iapmagicsort32_difficulty1-9",
+        "iapmagicsort_iapmagicsort32_difficulty1-8",
+        "iapmagicsort_iapmagicsort32_difficulty1-7",
+        "iapmagicsort_iapmagicsort32_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 36
+    },
+    {
+      "key": "33",
+      "source": "campaign",
+      "originalIndex": 33,
+      "seeds": [
+        "v3magicsort_v3magicsort33_difficulty2-5",
+        "v3magicsort_v3magicsort33_difficulty2-4",
+        "v3magicsort_v3magicsort33_difficulty2-1",
+        "v3magicsort_v3magicsort33_difficulty2-2",
+        "v3magicsort_v3magicsort33_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 37
+    },
+    {
+      "key": "34",
+      "source": "campaign",
+      "originalIndex": 34,
+      "seeds": [
+        "paywallms_paywallms34_difficulty3-20",
+        "paywallms_paywallms34_difficulty2-19",
+        "paywallms_paywallms34_difficulty3-18",
+        "paywallms_paywallms34_difficulty3-17",
+        "paywallms_paywallms34_difficulty3-16"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 38
+    },
+    {
+      "key": "35",
+      "source": "campaign",
+      "originalIndex": 35,
+      "seeds": [
+        "v3magicsort_v3magicsort35_difficulty1-5",
+        "v3magicsort_v3magicsort35_difficulty2-4",
+        "v3magicsort_v3magicsort35_difficulty2-3",
+        "v3magicsort_v3magicsort35_difficulty1-2",
+        "v3magicsort_v3magicsort35_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 39
+    },
+    {
+      "key": "p26",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 26",
+      "seeds": [
+        "daily_daily114_difficulty4-5",
+        "daily_daily114_difficulty4-4",
+        "daily_daily114_difficulty4-3",
+        "daily_daily114_difficulty4-2",
+        "daily_daily114_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 40
+    },
+    {
+      "key": "36",
+      "source": "campaign",
+      "originalIndex": 36,
+      "seeds": [
+        "iapmagicsort_iapmagicsort36_difficulty1-4",
+        "iapmagicsort_iapmagicsort36_difficulty1-5",
+        "iapmagicsort_iapmagicsort36_difficulty1-3",
+        "iapmagicsort_iapmagicsort36_difficulty1-2",
+        "iapmagicsort_iapmagicsort36_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 41
+    },
+    {
+      "key": "37",
+      "source": "campaign",
+      "originalIndex": 37,
+      "seeds": [
+        "iapmagicsort_iapmagicsort37_difficulty2-5",
+        "iapmagicsort_iapmagicsort37_difficulty2-4",
+        "iapmagicsort_iapmagicsort37_difficulty2-3",
+        "iapmagicsort_iapmagicsort37_difficulty2-2",
+        "iapmagicsort_iapmagicsort37_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 42
+    },
+    {
+      "key": "38",
+      "source": "campaign",
+      "originalIndex": 38,
+      "seeds": [
+        "v3magicsort_v3magicsort38_difficulty2-5",
+        "v3magicsort_v3magicsort38_difficulty2-4",
+        "v3magicsort_v3magicsort38_difficulty2-3",
+        "v3magicsort_v3magicsort38_difficulty2-2",
+        "v3magicsort_v3magicsort38_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 43
+    },
+    {
+      "key": "39",
+      "source": "campaign",
+      "originalIndex": 39,
+      "seeds": [
+        "v4pwms_v4pwms39_difficulty5-11",
+        "v4pwms_v4pwms39_difficulty5-13",
+        "v4pwms_v4pwms39_difficulty5-14",
+        "v4pwms_v4pwms39_difficulty5-12",
+        "v4pwms_v4pwms39_difficulty5-15"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 44
+    },
+    {
+      "key": "40",
+      "source": "campaign",
+      "originalIndex": 40,
+      "seeds": [
+        "v3magicsort_v3magicsort40_difficulty2-5",
+        "v3magicsort_v3magicsort40_difficulty1-3",
+        "v3magicsort_v3magicsort40_difficulty1-1",
+        "v3magicsort_v3magicsort40_difficulty2-2",
+        "v3magicsort_v3magicsort40_difficulty1-4"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 45
+    },
+    {
+      "key": "41",
+      "source": "campaign",
+      "originalIndex": 41,
+      "seeds": [
+        "iapmagicsort_iapmagicsort41_difficulty1-10",
+        "iapmagicsort_iapmagicsort41_difficulty1-9",
+        "iapmagicsort_iapmagicsort41_difficulty1-7",
+        "iapmagicsort_iapmagicsort41_difficulty1-8",
+        "iapmagicsort_iapmagicsort41_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 46
+    },
+    {
+      "key": "42",
+      "source": "campaign",
+      "originalIndex": 42,
+      "seeds": [
+        "v3magicsort_v3magicsort42_difficulty2-5",
+        "v3magicsort_v3magicsort42_difficulty2-4",
+        "v3magicsort_v3magicsort42_difficulty2-1",
+        "v3magicsort_v3magicsort42_difficulty2-2",
+        "v3magicsort_v3magicsort42_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 47
+    },
+    {
+      "key": "43",
+      "source": "campaign",
+      "originalIndex": 43,
+      "seeds": [
+        "v3magicsort_v3magicsort43_difficulty2-2",
+        "v3magicsort_v3magicsort43_difficulty2-3",
+        "v3magicsort_v3magicsort43_difficulty2-5",
+        "v3magicsort_v3magicsort43_difficulty2-4",
+        "v3magicsort_v3magicsort43_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 48
+    },
+    {
+      "key": "p27",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 27",
+      "seeds": [
+        "daily_daily109_difficulty4-5",
+        "daily_daily109_difficulty4-4",
+        "daily_daily109_difficulty4-3",
+        "daily_daily109_difficulty4-2",
+        "daily_daily109_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 49
+    },
+    {
+      "key": "44",
+      "source": "campaign",
+      "originalIndex": 44,
+      "seeds": [
+        "v4pwms_v4pwms44_difficulty5-11",
+        "v4pwms_v4pwms44_difficulty5-6",
+        "v4pwms_v4pwms44_difficulty4-12",
+        "v4pwms_v4pwms44_difficulty4-9",
+        "v4pwms_v4pwms44_difficulty4-8"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 50
+    },
+    {
+      "key": "45",
+      "source": "campaign",
+      "originalIndex": 45,
+      "seeds": [
+        "iapmagicsort_iapmagicsort45_difficulty1-10",
+        "iapmagicsort_iapmagicsort45_difficulty1-9",
+        "iapmagicsort_iapmagicsort45_difficulty1-8",
+        "iapmagicsort_iapmagicsort45_difficulty1-6",
+        "iapmagicsort_iapmagicsort45_difficulty1-7"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 51
+    },
+    {
+      "key": "46",
+      "source": "campaign",
+      "originalIndex": 46,
+      "seeds": [
+        "v3magicsort_v3magicsort46_difficulty2-5",
+        "v3magicsort_v3magicsort46_difficulty2-4",
+        "v3magicsort_v3magicsort46_difficulty2-2",
+        "v3magicsort_v3magicsort46_difficulty2-1",
+        "v3magicsort_v3magicsort46_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 52
+    },
+    {
+      "key": "47",
+      "source": "campaign",
+      "originalIndex": 47,
+      "seeds": [
+        "v2iapmagicsort_v2iapmagicsort47_difficulty1-8",
+        "v2iapmagicsort_v2iapmagicsort47_difficulty1-9",
+        "v2iapmagicsort_v2iapmagicsort47_difficulty1-7",
+        "v2iapmagicsort_v2iapmagicsort47_difficulty1-10",
+        "v2iapmagicsort_v2iapmagicsort47_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 53
+    },
+    {
+      "key": "48",
+      "source": "campaign",
+      "originalIndex": 48,
+      "seeds": [
+        "v3magicsort_v3magicsort48_difficulty2-4",
+        "v3magicsort_v3magicsort48_difficulty2-5",
+        "v3magicsort_v3magicsort48_difficulty2-3",
+        "v3magicsort_v3magicsort48_difficulty2-1",
+        "v3magicsort_v3magicsort48_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 54
+    },
+    {
+      "key": "49",
+      "source": "campaign",
+      "originalIndex": 49,
+      "seeds": [
+        "v5pwms_v5pwms49_difficulty5-6",
+        "v5pwms_v5pwms49_difficulty4-3",
+        "v5pwms_v5pwms49_difficulty4-4",
+        "v5pwms_v5pwms49_difficulty4-2",
+        "v5pwms_v5pwms49_difficulty4-5"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 55
+    },
+    {
+      "key": "50",
+      "source": "campaign",
+      "originalIndex": 50,
+      "seeds": [
+        "v3magicsort_v3magicsort50_difficulty1-5",
+        "v3magicsort_v3magicsort50_difficulty1-3",
+        "v3magicsort_v3magicsort50_difficulty1-4",
+        "v3magicsort_v3magicsort50_difficulty1-1",
+        "v3magicsort_v3magicsort50_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 56
+    },
+    {
+      "key": "51",
+      "source": "campaign",
+      "originalIndex": 51,
+      "seeds": [
+        "iapmagicsort_iapmagicsort51_difficulty1-9",
+        "iapmagicsort_iapmagicsort51_difficulty1-10",
+        "iapmagicsort_iapmagicsort51_difficulty1-8",
+        "iapmagicsort_iapmagicsort51_difficulty1-7",
+        "iapmagicsort_iapmagicsort51_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 57
+    },
+    {
+      "key": "c3",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 3",
+      "seeds": [
+        "daily_daily105_difficulty4-5",
+        "daily_daily105_difficulty4-4",
+        "daily_daily105_difficulty4-3",
+        "daily_daily105_difficulty4-2",
+        "daily_daily105_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 58
+    },
+    {
+      "key": "52",
+      "source": "campaign",
+      "originalIndex": 52,
+      "seeds": [
+        "v3magicsort_v3magicsort52_difficulty2-3",
+        "v3magicsort_v3magicsort52_difficulty2-4",
+        "v3magicsort_v3magicsort52_difficulty2-5",
+        "v3magicsort_v3magicsort52_difficulty2-2",
+        "v3magicsort_v3magicsort52_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 59
+    },
+    {
+      "key": "53",
+      "source": "campaign",
+      "originalIndex": 53,
+      "seeds": [
+        "v3magicsort_v3magicsort53_difficulty2-5",
+        "v3magicsort_v3magicsort53_difficulty2-2",
+        "v3magicsort_v3magicsort53_difficulty2-4",
+        "v3magicsort_v3magicsort53_difficulty2-3",
+        "v3magicsort_v3magicsort53_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 60
+    },
+    {
+      "key": "54",
+      "source": "campaign",
+      "originalIndex": 54,
+      "seeds": [
+        "paywallms_paywallms54_difficulty3-20",
+        "paywallms_paywallms54_difficulty3-19",
+        "paywallms_paywallms54_difficulty3-18",
+        "paywallms_paywallms54_difficulty3-17",
+        "paywallms_paywallms54_difficulty3-16"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 61
+    },
+    {
+      "key": "55",
+      "source": "campaign",
+      "originalIndex": 55,
+      "seeds": [
+        "v3magicsort_v3magicsort55_difficulty2-5",
+        "v3magicsort_v3magicsort55_difficulty1-3",
+        "v3magicsort_v3magicsort55_difficulty1-4",
+        "v3magicsort_v3magicsort55_difficulty1-1",
+        "v3magicsort_v3magicsort55_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 62
+    },
+    {
+      "key": "56",
+      "source": "campaign",
+      "originalIndex": 56,
+      "seeds": [
+        "v3magicsort_v3magicsort56_difficulty2-4",
+        "v3magicsort_v3magicsort56_difficulty2-3",
+        "v3magicsort_v3magicsort56_difficulty2-5",
+        "v3magicsort_v3magicsort56_difficulty2-1",
+        "v3magicsort_v3magicsort56_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 63
+    },
+    {
+      "key": "57",
+      "source": "campaign",
+      "originalIndex": 57,
+      "seeds": [
+        "v2iapmagicsort_v2iapmagicsort57_difficulty2-10",
+        "v2iapmagicsort_v2iapmagicsort57_difficulty2-6",
+        "v2iapmagicsort_v2iapmagicsort57_difficulty2-7",
+        "v2iapmagicsort_v2iapmagicsort57_difficulty1-8",
+        "v2iapmagicsort_v2iapmagicsort57_difficulty1-9"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 64
+    },
+    {
+      "key": "58",
+      "source": "campaign",
+      "originalIndex": 58,
+      "seeds": [
+        "v3magicsort_v3magicsort58_difficulty2-5",
+        "v3magicsort_v3magicsort58_difficulty2-3",
+        "v3magicsort_v3magicsort58_difficulty2-1",
+        "v3magicsort_v3magicsort58_difficulty2-4",
+        "v3magicsort_v3magicsort58_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 65
+    },
+    {
+      "key": "c7",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 7",
+      "seeds": [
+        "daily_daily110_difficulty4-5",
+        "daily_daily110_difficulty4-4",
+        "daily_daily110_difficulty4-3",
+        "daily_daily110_difficulty4-2",
+        "daily_daily110_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 66
+    },
+    {
+      "key": "59",
+      "source": "campaign",
+      "originalIndex": 59,
+      "seeds": [
+        "paywallms_paywallms59_difficulty5-30",
+        "paywallms_paywallms59_difficulty5-29",
+        "paywallms_paywallms59_difficulty5-28",
+        "paywallms_paywallms59_difficulty5-27",
+        "paywallms_paywallms59_difficulty5-26"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 67
+    },
+    {
+      "key": "60",
+      "source": "campaign",
+      "originalIndex": 60,
+      "seeds": [
+        "v3magicsort_v3magicsort60_difficulty1-5",
+        "v3magicsort_v3magicsort60_difficulty1-1",
+        "v3magicsort_v3magicsort60_difficulty1-3",
+        "v3magicsort_v3magicsort60_difficulty1-2",
+        "v3magicsort_v3magicsort60_difficulty1-4"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 68
+    },
+    {
+      "key": "61",
+      "source": "campaign",
+      "originalIndex": 61,
+      "seeds": [
+        "v3magicsort_v3magicsort61_difficulty1-5",
+        "v3magicsort_v3magicsort61_difficulty1-4",
+        "v3magicsort_v3magicsort61_difficulty1-1",
+        "v3magicsort_v3magicsort61_difficulty2-3",
+        "v3magicsort_v3magicsort61_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 69
+    },
+    {
+      "key": "62",
+      "source": "campaign",
+      "originalIndex": 62,
+      "seeds": [
+        "v3magicsort_v3magicsort62_difficulty2-5",
+        "v3magicsort_v3magicsort62_difficulty3-1",
+        "v3magicsort_v3magicsort62_difficulty2-4",
+        "v3magicsort_v3magicsort62_difficulty2-2",
+        "v3magicsort_v3magicsort62_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 70
+    },
+    {
+      "key": "63",
+      "source": "campaign",
+      "originalIndex": 63,
+      "seeds": [
+        "v3magicsort_v3magicsort63_difficulty1-5",
+        "v3magicsort_v3magicsort63_difficulty1-2",
+        "v3magicsort_v3magicsort63_difficulty1-4",
+        "v3magicsort_v3magicsort63_difficulty1-3",
+        "v3magicsort_v3magicsort63_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 71
+    },
+    {
+      "key": "64",
+      "source": "campaign",
+      "originalIndex": 64,
+      "seeds": [
+        "v3magicsort_v3magicsort64_difficulty1-5",
+        "v3magicsort_v3magicsort64_difficulty1-4",
+        "v3magicsort_v3magicsort64_difficulty1-3",
+        "v3magicsort_v3magicsort64_difficulty1-2",
+        "v3magicsort_v3magicsort64_difficulty2-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 72
+    },
+    {
+      "key": "65",
+      "source": "campaign",
+      "originalIndex": 65,
+      "seeds": [
+        "v3magicsort_v3magicsort65_difficulty2-5",
+        "v3magicsort_v3magicsort65_difficulty1-2",
+        "v3magicsort_v3magicsort65_difficulty2-4",
+        "v3magicsort_v3magicsort65_difficulty1-3",
+        "v3magicsort_v3magicsort65_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 73
+    },
+    {
+      "key": "66",
+      "source": "campaign",
+      "originalIndex": 66,
+      "seeds": [
+        "v3magicsort_v3magicsort66_difficulty2-4",
+        "v3magicsort_v3magicsort66_difficulty2-5",
+        "v3magicsort_v3magicsort66_difficulty2-3",
+        "v3magicsort_v3magicsort66_difficulty2-2",
+        "v3magicsort_v3magicsort66_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 74
+    },
+    {
+      "key": "c11",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 11",
+      "seeds": [
+        "daily_daily113_difficulty4-5",
+        "daily_daily113_difficulty4-4",
+        "daily_daily113_difficulty4-3",
+        "daily_daily113_difficulty4-2",
+        "daily_daily113_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 75
+    },
+    {
+      "key": "67",
+      "source": "campaign",
+      "originalIndex": 67,
+      "seeds": [
+        "v3magicsort_v3magicsort67_difficulty2-4",
+        "v3magicsort_v3magicsort67_difficulty2-2",
+        "v3magicsort_v3magicsort67_difficulty2-5",
+        "v3magicsort_v3magicsort67_difficulty2-3",
+        "v3magicsort_v3magicsort67_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 76
+    },
+    {
+      "key": "68",
+      "source": "campaign",
+      "originalIndex": 68,
+      "seeds": [
+        "v3magicsort_v3magicsort68_difficulty2-5",
+        "v3magicsort_v3magicsort68_difficulty2-4",
+        "v3magicsort_v3magicsort68_difficulty2-3",
+        "v3magicsort_v3magicsort68_difficulty2-2",
+        "v3magicsort_v3magicsort68_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 77
+    },
+    {
+      "key": "69",
+      "source": "campaign",
+      "originalIndex": 69,
+      "seeds": [
+        "v4pwms_v4pwms69_difficulty5-5",
+        "v4pwms_v4pwms69_difficulty5-4",
+        "v4pwms_v4pwms69_difficulty5-3",
+        "v4pwms_v4pwms69_difficulty5-2",
+        "v4pwms_v4pwms69_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 78
+    },
+    {
+      "key": "70",
+      "source": "campaign",
+      "originalIndex": 70,
+      "seeds": [
+        "v3magicsort_v3magicsort70_difficulty2-4",
+        "v3magicsort_v3magicsort70_difficulty2-3",
+        "v3magicsort_v3magicsort70_difficulty1-5",
+        "v3magicsort_v3magicsort70_difficulty1-1",
+        "v3magicsort_v3magicsort70_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 79
+    },
+    {
+      "key": "71",
+      "source": "campaign",
+      "originalIndex": 71,
+      "seeds": [
+        "iapmagicsort_iapmagicsort71_difficulty1-5",
+        "iapmagicsort_iapmagicsort71_difficulty1-4",
+        "iapmagicsort_iapmagicsort71_difficulty1-3",
+        "iapmagicsort_iapmagicsort71_difficulty1-2",
+        "iapmagicsort_iapmagicsort71_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 80
+    },
+    {
+      "key": "72",
+      "source": "campaign",
+      "originalIndex": 72,
+      "seeds": [
+        "v3magicsort_v3magicsort72_difficulty1-4",
+        "v3magicsort_v3magicsort72_difficulty1-5",
+        "v3magicsort_v3magicsort72_difficulty1-2",
+        "v3magicsort_v3magicsort72_difficulty2-3",
+        "v3magicsort_v3magicsort72_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 81
+    },
+    {
+      "key": "73",
+      "source": "campaign",
+      "originalIndex": 73,
+      "seeds": [
+        "iapmagicsort_iapmagicsort73_difficulty1-5",
+        "iapmagicsort_iapmagicsort73_difficulty1-4",
+        "iapmagicsort_iapmagicsort73_difficulty1-2",
+        "iapmagicsort_iapmagicsort73_difficulty1-3",
+        "iapmagicsort_iapmagicsort73_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 82
+    },
+    {
+      "key": "74",
+      "source": "campaign",
+      "originalIndex": 74,
+      "seeds": [
+        "v2paywallms_v2paywallms74_difficulty5-6",
+        "v2paywallms_v2paywallms74_difficulty4-7",
+        "v2paywallms_v2paywallms74_difficulty4-3",
+        "v2paywallms_v2paywallms74_difficulty5-8",
+        "v2paywallms_v2paywallms74_difficulty5-9"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 83
+    },
+    {
+      "key": "c13",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 13",
+      "seeds": [
+        "daily_daily107_difficulty4-5",
+        "daily_daily107_difficulty4-4",
+        "daily_daily107_difficulty4-3",
+        "daily_daily107_difficulty4-2",
+        "daily_daily107_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 84
+    },
+    {
+      "key": "75",
+      "source": "campaign",
+      "originalIndex": 75,
+      "seeds": [
+        "v3magicsort_v3magicsort75_difficulty1-5",
+        "v3magicsort_v3magicsort75_difficulty1-3",
+        "v3magicsort_v3magicsort75_difficulty1-4",
+        "v3magicsort_v3magicsort75_difficulty1-1",
+        "v3magicsort_v3magicsort75_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 85
+    },
+    {
+      "key": "76",
+      "source": "campaign",
+      "originalIndex": 76,
+      "seeds": [
+        "v3magicsort_v3magicsort76_difficulty1-4",
+        "v3magicsort_v3magicsort76_difficulty1-5",
+        "v3magicsort_v3magicsort76_difficulty2-3",
+        "v3magicsort_v3magicsort76_difficulty1-2",
+        "v3magicsort_v3magicsort76_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 86
+    },
+    {
+      "key": "77",
+      "source": "campaign",
+      "originalIndex": 77,
+      "seeds": [
+        "v3magicsort_v3magicsort77_difficulty2-4",
+        "v3magicsort_v3magicsort77_difficulty2-3",
+        "v3magicsort_v3magicsort77_difficulty2-5",
+        "v3magicsort_v3magicsort77_difficulty2-1",
+        "v3magicsort_v3magicsort77_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 87
+    },
+    {
+      "key": "78",
+      "source": "campaign",
+      "originalIndex": 78,
+      "seeds": [
+        "v3magicsort_v3magicsort78_difficulty2-5",
+        "v3magicsort_v3magicsort78_difficulty2-4",
+        "v3magicsort_v3magicsort78_difficulty2-2",
+        "v3magicsort_v3magicsort78_difficulty2-3",
+        "v3magicsort_v3magicsort78_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 88
+    },
+    {
+      "key": "79",
+      "source": "campaign",
+      "originalIndex": 79,
+      "seeds": [
+        "paywallms_paywallms79_difficulty5-35",
+        "paywallms_paywallms79_difficulty5-34",
+        "paywallms_paywallms79_difficulty5-33",
+        "paywallms_paywallms79_difficulty5-32",
+        "paywallms_paywallms79_difficulty5-31"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 89
+    },
+    {
+      "key": "80",
+      "source": "campaign",
+      "originalIndex": 80,
+      "seeds": [
+        "v3magicsort_v3magicsort80_difficulty2-5",
+        "v3magicsort_v3magicsort80_difficulty2-4",
+        "v3magicsort_v3magicsort80_difficulty1-1",
+        "v3magicsort_v3magicsort80_difficulty1-2",
+        "v3magicsort_v3magicsort80_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 90
+    },
+    {
+      "key": "81",
+      "source": "campaign",
+      "originalIndex": 81,
+      "seeds": [
+        "paywallms_paywallms81_difficulty1-25",
+        "paywallms_paywallms81_difficulty2-24",
+        "paywallms_paywallms81_difficulty1-23",
+        "paywallms_paywallms81_difficulty2-22",
+        "paywallms_paywallms81_difficulty1-21"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 91
+    },
+    {
+      "key": "82",
+      "source": "campaign",
+      "originalIndex": 82,
+      "seeds": [
+        "iapmagicsort_iapmagicsort82_difficulty1-9",
+        "iapmagicsort_iapmagicsort82_difficulty1-10",
+        "iapmagicsort_iapmagicsort82_difficulty1-7",
+        "iapmagicsort_iapmagicsort82_difficulty1-8",
+        "iapmagicsort_iapmagicsort82_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 92
+    },
+    {
+      "key": "c27",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 27",
+      "seeds": [
+        "daily_daily9_difficulty4-10",
+        "daily_daily9_difficulty4-9",
+        "daily_daily9_difficulty4-8",
+        "daily_daily9_difficulty4-7",
+        "daily_daily9_difficulty4-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 93
+    },
+    {
+      "key": "83",
+      "source": "campaign",
+      "originalIndex": 83,
+      "seeds": [
+        "iapmagicsort_iapmagicsort83_difficulty2-5",
+        "iapmagicsort_iapmagicsort83_difficulty2-4",
+        "iapmagicsort_iapmagicsort83_difficulty2-2",
+        "iapmagicsort_iapmagicsort83_difficulty2-3",
+        "iapmagicsort_iapmagicsort83_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 94
+    },
+    {
+      "key": "84",
+      "source": "campaign",
+      "originalIndex": 84,
+      "seeds": [
+        "v4pwms_v4pwms84_difficulty5-17",
+        "v4pwms_v4pwms84_difficulty5-16",
+        "v4pwms_v4pwms84_difficulty4-15",
+        "v4pwms_v4pwms84_difficulty4-14",
+        "v4pwms_v4pwms84_difficulty4-13"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 95
+    },
+    {
+      "key": "85",
+      "source": "campaign",
+      "originalIndex": 85,
+      "seeds": [
+        "v3magicsort_v3magicsort85_difficulty2-4",
+        "v3magicsort_v3magicsort85_difficulty2-5",
+        "v3magicsort_v3magicsort85_difficulty1-2",
+        "v3magicsort_v3magicsort85_difficulty2-3",
+        "v3magicsort_v3magicsort85_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 96
+    },
+    {
+      "key": "86",
+      "source": "campaign",
+      "originalIndex": 86,
+      "seeds": [
+        "v3magicsort_v3magicsort86_difficulty3-5",
+        "v3magicsort_v3magicsort86_difficulty2-4",
+        "v3magicsort_v3magicsort86_difficulty2-1",
+        "v3magicsort_v3magicsort86_difficulty3-3",
+        "v3magicsort_v3magicsort86_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 97
+    },
+    {
+      "key": "87",
+      "source": "campaign",
+      "originalIndex": 87,
+      "seeds": [
+        "paywallms_paywallms87_difficulty1-10",
+        "paywallms_paywallms87_difficulty1-9",
+        "paywallms_paywallms87_difficulty2-8",
+        "paywallms_paywallms87_difficulty1-7",
+        "paywallms_paywallms87_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 98
+    },
+    {
+      "key": "88",
+      "source": "campaign",
+      "originalIndex": 88,
+      "seeds": [
+        "v3magicsort_v3magicsort88_difficulty2-5",
+        "v3magicsort_v3magicsort88_difficulty2-4",
+        "v3magicsort_v3magicsort88_difficulty2-2",
+        "v3magicsort_v3magicsort88_difficulty2-3",
+        "v3magicsort_v3magicsort88_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 99
+    },
+    {
+      "key": "89",
+      "source": "campaign",
+      "originalIndex": 89,
+      "seeds": [
+        "paywallms_paywallms89_difficulty5-25",
+        "paywallms_paywallms89_difficulty5-24",
+        "paywallms_paywallms89_difficulty5-23",
+        "paywallms_paywallms89_difficulty5-22",
+        "paywallms_paywallms89_difficulty5-21"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 100
+    },
+    {
+      "key": "90",
+      "source": "campaign",
+      "originalIndex": 90,
+      "seeds": [
+        "v3magicsort_v3magicsort90_difficulty2-5",
+        "v3magicsort_v3magicsort90_difficulty2-4",
+        "v3magicsort_v3magicsort90_difficulty1-2",
+        "v3magicsort_v3magicsort90_difficulty2-3",
+        "v3magicsort_v3magicsort90_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 101
+    },
+    {
+      "key": "c29",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 29",
+      "seeds": [
+        "daily_daily112_difficulty4-5",
+        "daily_daily112_difficulty4-4",
+        "daily_daily112_difficulty4-3",
+        "daily_daily112_difficulty4-2",
+        "daily_daily112_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 36,
+      "colours": 3,
+      "difficulty": 0.1837,
+      "number": 102
+    },
+    {
+      "key": "91",
+      "source": "campaign",
+      "originalIndex": 91,
+      "seeds": [
+        "iapmagicsort_iapmagicsort91_difficulty1-10",
+        "iapmagicsort_iapmagicsort91_difficulty1-8",
+        "iapmagicsort_iapmagicsort91_difficulty1-9",
+        "iapmagicsort_iapmagicsort91_difficulty1-6",
+        "iapmagicsort_iapmagicsort91_difficulty1-7"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 103
+    },
+    {
+      "key": "92",
+      "source": "campaign",
+      "originalIndex": 92,
+      "seeds": [
+        "iapmagicsort_iapmagicsort92_difficulty3-7",
+        "iapmagicsort_iapmagicsort92_difficulty2-6",
+        "iapmagicsort_iapmagicsort92_difficulty2-5",
+        "iapmagicsort_iapmagicsort92_difficulty2-4",
+        "iapmagicsort_iapmagicsort92_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 104
+    },
+    {
+      "key": "93",
+      "source": "campaign",
+      "originalIndex": 93,
+      "seeds": [
+        "v3magicsort_v3magicsort93_difficulty2-5",
+        "v3magicsort_v3magicsort93_difficulty2-4",
+        "v3magicsort_v3magicsort93_difficulty3-3",
+        "v3magicsort_v3magicsort93_difficulty3-2",
+        "v3magicsort_v3magicsort93_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 105
+    },
+    {
+      "key": "94",
+      "source": "campaign",
+      "originalIndex": 94,
+      "seeds": [
+        "v4pwms_v4pwms94_difficulty4-11",
+        "v4pwms_v4pwms94_difficulty5-10",
+        "v4pwms_v4pwms94_difficulty4-9",
+        "v4pwms_v4pwms94_difficulty5-8",
+        "v4pwms_v4pwms94_difficulty4-7"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 106
+    },
+    {
+      "key": "95",
+      "source": "campaign",
+      "originalIndex": 95,
+      "seeds": [
+        "v3magicsort_v3magicsort95_difficulty2-3",
+        "v3magicsort_v3magicsort95_difficulty2-5",
+        "v3magicsort_v3magicsort95_difficulty1-2",
+        "v3magicsort_v3magicsort95_difficulty2-4",
+        "v3magicsort_v3magicsort95_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 107
+    },
+    {
+      "key": "96",
+      "source": "campaign",
+      "originalIndex": 96,
+      "seeds": [
+        "v3magicsort_v3magicsort96_difficulty3-5",
+        "v3magicsort_v3magicsort96_difficulty3-2",
+        "v3magicsort_v3magicsort96_difficulty2-4",
+        "v3magicsort_v3magicsort96_difficulty3-1",
+        "v3magicsort_v3magicsort96_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 108
+    },
+    {
+      "key": "97",
+      "source": "campaign",
+      "originalIndex": 97,
+      "seeds": [
+        "v3magicsort_v3magicsort97_difficulty4-4",
+        "v3magicsort_v3magicsort97_difficulty3-5",
+        "v3magicsort_v3magicsort97_difficulty3-3",
+        "v3magicsort_v3magicsort97_difficulty4-2",
+        "v3magicsort_v3magicsort97_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 109
+    },
+    {
+      "key": "98",
+      "source": "campaign",
+      "originalIndex": 98,
+      "seeds": [
+        "v3magicsort_v3magicsort98_difficulty3-3",
+        "v3magicsort_v3magicsort98_difficulty3-4",
+        "v3magicsort_v3magicsort98_difficulty3-5",
+        "v3magicsort_v3magicsort98_difficulty3-1",
+        "v3magicsort_v3magicsort98_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 110
+    },
+    {
+      "key": "p3",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 3",
+      "seeds": [
+        "daily_daily95_difficulty5-5",
+        "daily_daily95_difficulty5-4",
+        "daily_daily95_difficulty5-3",
+        "daily_daily95_difficulty5-2",
+        "daily_daily95_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 111
+    },
+    {
+      "key": "99",
+      "source": "campaign",
+      "originalIndex": 99,
+      "seeds": [
+        "paywallms_paywallms99_difficulty5-34",
+        "paywallms_paywallms99_difficulty5-33",
+        "paywallms_paywallms99_difficulty5-32",
+        "paywallms_paywallms99_difficulty5-31",
+        "paywallms_paywallms99_difficulty5-25"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 112
+    },
+    {
+      "key": "100",
+      "source": "campaign",
+      "originalIndex": 100,
+      "seeds": [
+        "v3magicsort_v3magicsort100_difficulty1-5",
+        "v3magicsort_v3magicsort100_difficulty2-2",
+        "v3magicsort_v3magicsort100_difficulty2-3",
+        "v3magicsort_v3magicsort100_difficulty1-4",
+        "v3magicsort_v3magicsort100_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 113
+    },
+    {
+      "key": "101",
+      "source": "campaign",
+      "originalIndex": 101,
+      "seeds": [
+        "v3magicsort_v3magicsort101_difficulty3-5",
+        "v3magicsort_v3magicsort101_difficulty3-3",
+        "v3magicsort_v3magicsort101_difficulty3-2",
+        "v3magicsort_v3magicsort101_difficulty3-4",
+        "v3magicsort_v3magicsort101_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 114
+    },
+    {
+      "key": "p5",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 5",
+      "seeds": [
+        "daily_daily93_difficulty5-5",
+        "daily_daily93_difficulty5-4",
+        "daily_daily93_difficulty5-3",
+        "daily_daily93_difficulty5-2",
+        "daily_daily93_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 115
+    },
+    {
+      "key": "102",
+      "source": "campaign",
+      "originalIndex": 102,
+      "seeds": [
+        "iapmagicsort_iapmagicsort102_difficulty1-4",
+        "iapmagicsort_iapmagicsort102_difficulty2-5",
+        "iapmagicsort_iapmagicsort102_difficulty1-3",
+        "iapmagicsort_iapmagicsort102_difficulty1-2",
+        "iapmagicsort_iapmagicsort102_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 116
+    },
+    {
+      "key": "103",
+      "source": "campaign",
+      "originalIndex": 103,
+      "seeds": [
+        "v3magicsort_v3magicsort103_difficulty2-5",
+        "v3magicsort_v3magicsort103_difficulty2-4",
+        "v3magicsort_v3magicsort103_difficulty2-2",
+        "v3magicsort_v3magicsort103_difficulty3-3",
+        "v3magicsort_v3magicsort103_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 117
+    },
+    {
+      "key": "104",
+      "source": "campaign",
+      "originalIndex": 104,
+      "seeds": [
+        "v4pwms_v4pwms104_difficulty5-15",
+        "v4pwms_v4pwms104_difficulty4-14",
+        "v4pwms_v4pwms104_difficulty4-13",
+        "v4pwms_v4pwms104_difficulty5-12",
+        "v4pwms_v4pwms104_difficulty5-11"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 118
+    },
+    {
+      "key": "p6",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 6",
+      "seeds": [
+        "daily_daily13_difficulty1-15",
+        "daily_daily13_difficulty1-14",
+        "daily_daily13_difficulty1-13",
+        "daily_daily13_difficulty1-12",
+        "daily_daily13_difficulty1-11"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 119
+    },
+    {
+      "key": "105",
+      "source": "campaign",
+      "originalIndex": 105,
+      "seeds": [
+        "v3magicsort_v3magicsort105_difficulty2-5",
+        "v3magicsort_v3magicsort105_difficulty2-4",
+        "v3magicsort_v3magicsort105_difficulty2-2",
+        "v3magicsort_v3magicsort105_difficulty2-1",
+        "v3magicsort_v3magicsort105_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 120
+    },
+    {
+      "key": "106",
+      "source": "campaign",
+      "originalIndex": 106,
+      "seeds": [
+        "v3magicsort_v3magicsort106_difficulty3-5",
+        "v3magicsort_v3magicsort106_difficulty3-4",
+        "v3magicsort_v3magicsort106_difficulty3-3",
+        "v3magicsort_v3magicsort106_difficulty4-1",
+        "v3magicsort_v3magicsort106_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 121
+    },
+    {
+      "key": "107",
+      "source": "campaign",
+      "originalIndex": 107,
+      "seeds": [
+        "v3magicsort_v3magicsort107_difficulty3-4",
+        "v3magicsort_v3magicsort107_difficulty3-5",
+        "v3magicsort_v3magicsort107_difficulty2-2",
+        "v3magicsort_v3magicsort107_difficulty3-3",
+        "v3magicsort_v3magicsort107_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 122
+    },
+    {
+      "key": "108",
+      "source": "campaign",
+      "originalIndex": 108,
+      "seeds": [
+        "v3magicsort_v3magicsort108_difficulty2-5",
+        "v3magicsort_v3magicsort108_difficulty2-1",
+        "v3magicsort_v3magicsort108_difficulty2-2",
+        "v3magicsort_v3magicsort108_difficulty2-4",
+        "v3magicsort_v3magicsort108_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 123
+    },
+    {
+      "key": "p9",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 9",
+      "seeds": [
+        "daily_daily94_difficulty5-5",
+        "daily_daily94_difficulty5-4",
+        "daily_daily94_difficulty5-3",
+        "daily_daily94_difficulty5-2",
+        "daily_daily94_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 124
+    },
+    {
+      "key": "109",
+      "source": "campaign",
+      "originalIndex": 109,
+      "seeds": [
+        "paywallms_paywallms109_difficulty5-11",
+        "paywallms_paywallms109_difficulty5-10",
+        "paywallms_paywallms109_difficulty5-9",
+        "paywallms_paywallms109_difficulty5-8",
+        "paywallms_paywallms109_difficulty5-7"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 125
+    },
+    {
+      "key": "110",
+      "source": "campaign",
+      "originalIndex": 110,
+      "seeds": [
+        "iapmagicsort_iapmagicsort110_difficulty1-4",
+        "iapmagicsort_iapmagicsort110_difficulty1-5",
+        "iapmagicsort_iapmagicsort110_difficulty1-3",
+        "iapmagicsort_iapmagicsort110_difficulty1-2",
+        "iapmagicsort_iapmagicsort110_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 126
+    },
+    {
+      "key": "111",
+      "source": "campaign",
+      "originalIndex": 111,
+      "seeds": [
+        "v3magicsort_v3magicsort111_difficulty4-4",
+        "v3magicsort_v3magicsort111_difficulty3-5",
+        "v3magicsort_v3magicsort111_difficulty4-3",
+        "v3magicsort_v3magicsort111_difficulty3-1",
+        "v3magicsort_v3magicsort111_difficulty4-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 127
+    },
+    {
+      "key": "p21",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 21",
+      "seeds": [
+        "daily_daily78_difficulty1-5",
+        "daily_daily78_difficulty1-4",
+        "daily_daily78_difficulty1-3",
+        "daily_daily78_difficulty1-2",
+        "daily_daily78_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 128
+    },
+    {
+      "key": "112",
+      "source": "campaign",
+      "originalIndex": 112,
+      "seeds": [
+        "v3magicsort_v3magicsort112_difficulty2-4",
+        "v3magicsort_v3magicsort112_difficulty3-5",
+        "v3magicsort_v3magicsort112_difficulty2-1",
+        "v3magicsort_v3magicsort112_difficulty3-2",
+        "v3magicsort_v3magicsort112_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 129
+    },
+    {
+      "key": "113",
+      "source": "campaign",
+      "originalIndex": 113,
+      "seeds": [
+        "v3magicsort_v3magicsort113_difficulty2-4",
+        "v3magicsort_v3magicsort113_difficulty2-5",
+        "v3magicsort_v3magicsort113_difficulty3-3",
+        "v3magicsort_v3magicsort113_difficulty2-1",
+        "v3magicsort_v3magicsort113_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 28,
+      "colours": 7,
+      "difficulty": 0.1243,
+      "number": 130
+    },
+    {
+      "key": "114",
+      "source": "campaign",
+      "originalIndex": 114,
+      "seeds": [
+        "v3magicsort_v3magicsort114_difficulty3-4",
+        "v3magicsort_v3magicsort114_difficulty3-5",
+        "v3magicsort_v3magicsort114_difficulty2-1",
+        "v3magicsort_v3magicsort114_difficulty3-2",
+        "v3magicsort_v3magicsort114_difficulty2-3"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 131
+    },
+    {
+      "key": "115",
+      "source": "campaign",
+      "originalIndex": 115,
+      "seeds": [
+        "v3magicsort_v3magicsort115_difficulty2-4",
+        "v3magicsort_v3magicsort115_difficulty2-5",
+        "v3magicsort_v3magicsort115_difficulty2-1",
+        "v3magicsort_v3magicsort115_difficulty1-2",
+        "v3magicsort_v3magicsort115_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 132
+    },
+    {
+      "key": "p22",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 22",
+      "seeds": [
+        "daily_daily77_difficulty1-5",
+        "daily_daily77_difficulty1-4",
+        "daily_daily77_difficulty1-3",
+        "daily_daily77_difficulty1-2",
+        "daily_daily77_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 133
+    },
+    {
+      "key": "116",
+      "source": "campaign",
+      "originalIndex": 116,
+      "seeds": [
+        "v3magicsort_v3magicsort116_difficulty2-4",
+        "v3magicsort_v3magicsort116_difficulty3-5",
+        "v3magicsort_v3magicsort116_difficulty2-1",
+        "v3magicsort_v3magicsort116_difficulty2-2",
+        "v3magicsort_v3magicsort116_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 134
+    },
+    {
+      "key": "117",
+      "source": "campaign",
+      "originalIndex": 117,
+      "seeds": [
+        "v3magicsort_v3magicsort117_difficulty3-5",
+        "v3magicsort_v3magicsort117_difficulty4-3",
+        "v3magicsort_v3magicsort117_difficulty4-1",
+        "v3magicsort_v3magicsort117_difficulty3-4",
+        "v3magicsort_v3magicsort117_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 135
+    },
+    {
+      "key": "118",
+      "source": "campaign",
+      "originalIndex": 118,
+      "seeds": [
+        "v3magicsort_v3magicsort118_difficulty2-5",
+        "v3magicsort_v3magicsort118_difficulty2-4",
+        "v3magicsort_v3magicsort118_difficulty2-1",
+        "v3magicsort_v3magicsort118_difficulty2-3",
+        "v3magicsort_v3magicsort118_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 136
+    },
+    {
+      "key": "p25",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 25",
+      "seeds": [
+        "daily_daily17_difficulty1-10",
+        "daily_daily17_difficulty1-9",
+        "daily_daily17_difficulty1-8",
+        "daily_daily17_difficulty1-7",
+        "daily_daily17_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 137
+    },
+    {
+      "key": "119",
+      "source": "campaign",
+      "originalIndex": 119,
+      "seeds": [
+        "v3paywallms_v3paywallms119_difficulty4-2",
+        "v3paywallms_v3paywallms119_difficulty4-3",
+        "v3paywallms_v3paywallms119_difficulty4-4",
+        "v3paywallms_v3paywallms119_difficulty4-5",
+        "v3paywallms_v3paywallms119_difficulty4-6"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 138
+    },
+    {
+      "key": "120",
+      "source": "campaign",
+      "originalIndex": 120,
+      "seeds": [
+        "v3magicsort_v3magicsort120_difficulty2-5",
+        "v3magicsort_v3magicsort120_difficulty1-2",
+        "v3magicsort_v3magicsort120_difficulty1-4",
+        "v3magicsort_v3magicsort120_difficulty2-1",
+        "v3magicsort_v3magicsort120_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 139
+    },
+    {
+      "key": "121",
+      "source": "campaign",
+      "originalIndex": 121,
+      "seeds": [
+        "v3magicsort_v3magicsort121_difficulty3-5",
+        "v3magicsort_v3magicsort121_difficulty2-4",
+        "v3magicsort_v3magicsort121_difficulty3-3",
+        "v3magicsort_v3magicsort121_difficulty2-2",
+        "v3magicsort_v3magicsort121_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 140
+    },
+    {
+      "key": "122",
+      "source": "campaign",
+      "originalIndex": 122,
+      "seeds": [
+        "v3magicsort_v3magicsort122_difficulty3-5",
+        "v3magicsort_v3magicsort122_difficulty4-4",
+        "v3magicsort_v3magicsort122_difficulty3-2",
+        "v3magicsort_v3magicsort122_difficulty4-3",
+        "v3magicsort_v3magicsort122_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 141
+    },
+    {
+      "key": "p28",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 28",
+      "seeds": [
+        "daily_daily63_difficulty1-5",
+        "daily_daily63_difficulty1-4",
+        "daily_daily63_difficulty1-3",
+        "daily_daily63_difficulty1-2",
+        "daily_daily63_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 142
+    },
+    {
+      "key": "123",
+      "source": "campaign",
+      "originalIndex": 123,
+      "seeds": [
+        "v3magicsort_v3magicsort123_difficulty3-2",
+        "v3magicsort_v3magicsort123_difficulty2-4",
+        "v3magicsort_v3magicsort123_difficulty2-3",
+        "v3magicsort_v3magicsort123_difficulty1-5",
+        "v3magicsort_v3magicsort123_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 143
+    },
+    {
+      "key": "124",
+      "source": "campaign",
+      "originalIndex": 124,
+      "seeds": [
+        "v3magicsort_v3magicsort124_difficulty4-5",
+        "v3magicsort_v3magicsort124_difficulty3-3",
+        "v3magicsort_v3magicsort124_difficulty4-2",
+        "v3magicsort_v3magicsort124_difficulty3-4",
+        "v3magicsort_v3magicsort124_difficulty3-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 144
+    },
+    {
+      "key": "125",
+      "source": "campaign",
+      "originalIndex": 125,
+      "seeds": [
+        "v3magicsort_v3magicsort125_difficulty2-5",
+        "v3magicsort_v3magicsort125_difficulty2-4",
+        "v3magicsort_v3magicsort125_difficulty2-1",
+        "v3magicsort_v3magicsort125_difficulty2-2",
+        "v3magicsort_v3magicsort125_difficulty2-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 145
+    },
+    {
+      "key": "c2",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 2",
+      "seeds": [
+        "daily_daily81_difficulty1-5",
+        "daily_daily81_difficulty1-4",
+        "daily_daily81_difficulty1-3",
+        "daily_daily81_difficulty1-2",
+        "daily_daily81_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 146
+    },
+    {
+      "key": "126",
+      "source": "campaign",
+      "originalIndex": 126,
+      "seeds": [
+        "v3magicsort_v3magicsort126_difficulty2-5",
+        "v3magicsort_v3magicsort126_difficulty3-4",
+        "v3magicsort_v3magicsort126_difficulty3-3",
+        "v3magicsort_v3magicsort126_difficulty3-2",
+        "v3magicsort_v3magicsort126_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 147
+    },
+    {
+      "key": "127",
+      "source": "campaign",
+      "originalIndex": 127,
+      "seeds": [
+        "v3magicsort_v3magicsort127_difficulty4-5",
+        "v3magicsort_v3magicsort127_difficulty4-3",
+        "v3magicsort_v3magicsort127_difficulty4-4",
+        "v3magicsort_v3magicsort127_difficulty4-2",
+        "v3magicsort_v3magicsort127_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 148
+    },
+    {
+      "key": "128",
+      "source": "campaign",
+      "originalIndex": 128,
+      "seeds": [
+        "v3magicsort_v3magicsort128_difficulty4-5",
+        "v3magicsort_v3magicsort128_difficulty3-4",
+        "v3magicsort_v3magicsort128_difficulty3-3",
+        "v3magicsort_v3magicsort128_difficulty3-2",
+        "v3magicsort_v3magicsort128_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 149
+    },
+    {
+      "key": "129",
+      "source": "campaign",
+      "originalIndex": 129,
+      "seeds": [
+        "v2paywallms_v2paywallms129_difficulty5-5",
+        "v2paywallms_v2paywallms129_difficulty5-4",
+        "v2paywallms_v2paywallms129_difficulty5-3",
+        "v2paywallms_v2paywallms129_difficulty5-2",
+        "v2paywallms_v2paywallms129_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 150
+    },
+    {
+      "key": "c4",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 4",
+      "seeds": [
+        "daily_daily75_difficulty1-5",
+        "daily_daily75_difficulty1-4",
+        "daily_daily75_difficulty1-3",
+        "daily_daily75_difficulty1-2",
+        "daily_daily75_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 151
+    },
+    {
+      "key": "130",
+      "source": "campaign",
+      "originalIndex": 130,
+      "seeds": [
+        "v3magicsort_v3magicsort130_difficulty1-4",
+        "v3magicsort_v3magicsort130_difficulty2-5",
+        "v3magicsort_v3magicsort130_difficulty1-2",
+        "v3magicsort_v3magicsort130_difficulty1-3",
+        "v3magicsort_v3magicsort130_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 152
+    },
+    {
+      "key": "131",
+      "source": "campaign",
+      "originalIndex": 131,
+      "seeds": [
+        "v3magicsort_v3magicsort131_difficulty2-5",
+        "v3magicsort_v3magicsort131_difficulty3-4",
+        "v3magicsort_v3magicsort131_difficulty3-2",
+        "v3magicsort_v3magicsort131_difficulty3-1",
+        "v3magicsort_v3magicsort131_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 153
+    },
+    {
+      "key": "132",
+      "source": "campaign",
+      "originalIndex": 132,
+      "seeds": [
+        "v3magicsort_v3magicsort132_difficulty4-4",
+        "v3magicsort_v3magicsort132_difficulty4-5",
+        "v3magicsort_v3magicsort132_difficulty3-1",
+        "v3magicsort_v3magicsort132_difficulty4-2",
+        "v3magicsort_v3magicsort132_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 154
+    },
+    {
+      "key": "c9",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 9",
+      "seeds": [
+        "daily_daily15_difficulty1-10",
+        "daily_daily15_difficulty1-9",
+        "daily_daily15_difficulty1-8",
+        "daily_daily15_difficulty1-7",
+        "daily_daily15_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 155
+    },
+    {
+      "key": "133",
+      "source": "campaign",
+      "originalIndex": 133,
+      "seeds": [
+        "v3magicsort_v3magicsort133_difficulty3-5",
+        "v3magicsort_v3magicsort133_difficulty3-4",
+        "v3magicsort_v3magicsort133_difficulty3-1",
+        "v3magicsort_v3magicsort133_difficulty3-3",
+        "v3magicsort_v3magicsort133_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 156
+    },
+    {
+      "key": "134",
+      "source": "campaign",
+      "originalIndex": 134,
+      "seeds": [
+        "iapmagicsort_iapmagicsort134_difficulty5-5",
+        "iapmagicsort_iapmagicsort134_difficulty4-4",
+        "iapmagicsort_iapmagicsort134_difficulty4-2",
+        "iapmagicsort_iapmagicsort134_difficulty4-3",
+        "iapmagicsort_iapmagicsort134_difficulty5-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 157
+    },
+    {
+      "key": "135",
+      "source": "campaign",
+      "originalIndex": 135,
+      "seeds": [
+        "v3magicsort_v3magicsort135_difficulty2-4",
+        "v3magicsort_v3magicsort135_difficulty2-5",
+        "v3magicsort_v3magicsort135_difficulty2-2",
+        "v3magicsort_v3magicsort135_difficulty2-3",
+        "v3magicsort_v3magicsort135_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 158
+    },
+    {
+      "key": "136",
+      "source": "campaign",
+      "originalIndex": 136,
+      "seeds": [
+        "v3magicsort_v3magicsort136_difficulty3-4",
+        "v3magicsort_v3magicsort136_difficulty2-5",
+        "v3magicsort_v3magicsort136_difficulty3-2",
+        "v3magicsort_v3magicsort136_difficulty2-1",
+        "v3magicsort_v3magicsort136_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 159
+    },
+    {
+      "key": "c10",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 10",
+      "seeds": [
+        "daily_daily86_difficulty5-5",
+        "daily_daily86_difficulty5-4",
+        "daily_daily86_difficulty5-3",
+        "daily_daily86_difficulty5-2",
+        "daily_daily86_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 160
+    },
+    {
+      "key": "137",
+      "source": "campaign",
+      "originalIndex": 137,
+      "seeds": [
+        "v3magicsort_v3magicsort137_difficulty3-5",
+        "v3magicsort_v3magicsort137_difficulty3-1",
+        "v3magicsort_v3magicsort137_difficulty3-3",
+        "v3magicsort_v3magicsort137_difficulty3-4",
+        "v3magicsort_v3magicsort137_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 161
+    },
+    {
+      "key": "138",
+      "source": "campaign",
+      "originalIndex": 138,
+      "seeds": [
+        "v3magicsort_v3magicsort138_difficulty2-4",
+        "v3magicsort_v3magicsort138_difficulty2-5",
+        "v3magicsort_v3magicsort138_difficulty2-3",
+        "v3magicsort_v3magicsort138_difficulty2-1",
+        "v3magicsort_v3magicsort138_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 162
+    },
+    {
+      "key": "139",
+      "source": "campaign",
+      "originalIndex": 139,
+      "seeds": [
+        "v2paywallms_v2paywallms139_difficulty5-5",
+        "v2paywallms_v2paywallms139_difficulty5-4",
+        "v2paywallms_v2paywallms139_difficulty5-3",
+        "v2paywallms_v2paywallms139_difficulty5-2",
+        "v2paywallms_v2paywallms139_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 163
+    },
+    {
+      "key": "c12",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 12",
+      "seeds": [
+        "daily_daily73_difficulty1-5",
+        "daily_daily73_difficulty1-4",
+        "daily_daily73_difficulty1-3",
+        "daily_daily73_difficulty1-2",
+        "daily_daily73_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 164
+    },
+    {
+      "key": "140",
+      "source": "campaign",
+      "originalIndex": 140,
+      "seeds": [
+        "v3magicsort_v3magicsort140_difficulty2-5",
+        "v3magicsort_v3magicsort140_difficulty2-4",
+        "v3magicsort_v3magicsort140_difficulty2-3",
+        "v3magicsort_v3magicsort140_difficulty2-1",
+        "v3magicsort_v3magicsort140_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 165
+    },
+    {
+      "key": "141",
+      "source": "campaign",
+      "originalIndex": 141,
+      "seeds": [
+        "v3magicsort_v3magicsort141_difficulty3-5",
+        "v3magicsort_v3magicsort141_difficulty2-3",
+        "v3magicsort_v3magicsort141_difficulty2-2",
+        "v3magicsort_v3magicsort141_difficulty2-4",
+        "v3magicsort_v3magicsort141_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 166
+    },
+    {
+      "key": "142",
+      "source": "campaign",
+      "originalIndex": 142,
+      "seeds": [
+        "v3magicsort_v3magicsort142_difficulty4-5",
+        "v3magicsort_v3magicsort142_difficulty4-1",
+        "v3magicsort_v3magicsort142_difficulty3-4",
+        "v3magicsort_v3magicsort142_difficulty4-2",
+        "v3magicsort_v3magicsort142_difficulty4-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 167
+    },
+    {
+      "key": "c17",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 17",
+      "seeds": [
+        "daily_daily79_difficulty1-5",
+        "daily_daily79_difficulty1-4",
+        "daily_daily79_difficulty1-3",
+        "daily_daily79_difficulty1-2",
+        "daily_daily79_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 168
+    },
+    {
+      "key": "143",
+      "source": "campaign",
+      "originalIndex": 143,
+      "seeds": [
+        "v3magicsort_v3magicsort143_difficulty3-5",
+        "v3magicsort_v3magicsort143_difficulty2-3",
+        "v3magicsort_v3magicsort143_difficulty3-4",
+        "v3magicsort_v3magicsort143_difficulty3-2",
+        "v3magicsort_v3magicsort143_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 169
+    },
+    {
+      "key": "144",
+      "source": "campaign",
+      "originalIndex": 144,
+      "seeds": [
+        "v3magicsort_v3magicsort144_difficulty5-3",
+        "v3magicsort_v3magicsort144_difficulty5-4",
+        "v3magicsort_v3magicsort144_difficulty5-5",
+        "v3magicsort_v3magicsort144_difficulty5-2",
+        "v3magicsort_v3magicsort144_difficulty5-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 170
+    },
+    {
+      "key": "145",
+      "source": "campaign",
+      "originalIndex": 145,
+      "seeds": [
+        "v3magicsort_v3magicsort145_difficulty2-4",
+        "v3magicsort_v3magicsort145_difficulty2-5",
+        "v3magicsort_v3magicsort145_difficulty2-3",
+        "v3magicsort_v3magicsort145_difficulty2-1",
+        "v3magicsort_v3magicsort145_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 171
+    },
+    {
+      "key": "146",
+      "source": "campaign",
+      "originalIndex": 146,
+      "seeds": [
+        "v3magicsort_v3magicsort146_difficulty4-4",
+        "v3magicsort_v3magicsort146_difficulty3-3",
+        "v3magicsort_v3magicsort146_difficulty4-5",
+        "v3magicsort_v3magicsort146_difficulty4-1",
+        "v3magicsort_v3magicsort146_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 172
+    },
+    {
+      "key": "c18",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 18",
+      "seeds": [
+        "daily_daily70_difficulty1-5",
+        "daily_daily70_difficulty1-4",
+        "daily_daily70_difficulty1-3",
+        "daily_daily70_difficulty1-2",
+        "daily_daily70_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 173
+    },
+    {
+      "key": "147",
+      "source": "campaign",
+      "originalIndex": 147,
+      "seeds": [
+        "paywallms_paywallms147_difficulty2-5",
+        "paywallms_paywallms147_difficulty1-4",
+        "paywallms_paywallms147_difficulty2-3",
+        "paywallms_paywallms147_difficulty2-2",
+        "paywallms_paywallms147_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 174
+    },
+    {
+      "key": "148",
+      "source": "campaign",
+      "originalIndex": 148,
+      "seeds": [
+        "v3magicsort_v3magicsort148_difficulty2-4",
+        "v3magicsort_v3magicsort148_difficulty3-5",
+        "v3magicsort_v3magicsort148_difficulty2-2",
+        "v3magicsort_v3magicsort148_difficulty2-3",
+        "v3magicsort_v3magicsort148_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 175
+    },
+    {
+      "key": "149",
+      "source": "campaign",
+      "originalIndex": 149,
+      "seeds": [
+        "v3magicsort_v3magicsort149_difficulty5-5",
+        "v3magicsort_v3magicsort149_difficulty5-4",
+        "v3magicsort_v3magicsort149_difficulty5-2",
+        "v3magicsort_v3magicsort149_difficulty5-3",
+        "v3magicsort_v3magicsort149_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 176
+    },
+    {
+      "key": "c19",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 19",
+      "seeds": [
+        "daily_daily60_difficulty1-5",
+        "daily_daily60_difficulty1-4",
+        "daily_daily60_difficulty1-3",
+        "daily_daily60_difficulty1-2",
+        "daily_daily60_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 177
+    },
+    {
+      "key": "150",
+      "source": "campaign",
+      "originalIndex": 150,
+      "seeds": [
+        "v3magicsort_v3magicsort150_difficulty2-5",
+        "v3magicsort_v3magicsort150_difficulty2-3",
+        "v3magicsort_v3magicsort150_difficulty2-4",
+        "v3magicsort_v3magicsort150_difficulty1-2",
+        "v3magicsort_v3magicsort150_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 178
+    },
+    {
+      "key": "151",
+      "source": "campaign",
+      "originalIndex": 151,
+      "seeds": [
+        "paywallms_paywallms151_difficulty2-5",
+        "paywallms_paywallms151_difficulty2-4",
+        "paywallms_paywallms151_difficulty2-3",
+        "paywallms_paywallms151_difficulty2-2",
+        "paywallms_paywallms151_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 179
+    },
+    {
+      "key": "152",
+      "source": "campaign",
+      "originalIndex": 152,
+      "seeds": [
+        "v3magicsort_v3magicsort152_difficulty4-4",
+        "v3magicsort_v3magicsort152_difficulty4-5",
+        "v3magicsort_v3magicsort152_difficulty4-2",
+        "v3magicsort_v3magicsort152_difficulty4-3",
+        "v3magicsort_v3magicsort152_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 180
+    },
+    {
+      "key": "153",
+      "source": "campaign",
+      "originalIndex": 153,
+      "seeds": [
+        "v3magicsort_v3magicsort153_difficulty4-3",
+        "v3magicsort_v3magicsort153_difficulty3-4",
+        "v3magicsort_v3magicsort153_difficulty4-5",
+        "v3magicsort_v3magicsort153_difficulty4-1",
+        "v3magicsort_v3magicsort153_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 181
+    },
+    {
+      "key": "c20",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 20",
+      "seeds": [
+        "daily_daily91_difficulty5-5",
+        "daily_daily91_difficulty5-4",
+        "daily_daily91_difficulty5-3",
+        "daily_daily91_difficulty5-2",
+        "daily_daily91_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 182
+    },
+    {
+      "key": "154",
+      "source": "campaign",
+      "originalIndex": 154,
+      "seeds": [
+        "v3magicsort_v3magicsort154_difficulty5-4",
+        "v3magicsort_v3magicsort154_difficulty5-5",
+        "v3magicsort_v3magicsort154_difficulty5-3",
+        "v3magicsort_v3magicsort154_difficulty5-1",
+        "v3magicsort_v3magicsort154_difficulty4-2"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 183
+    },
+    {
+      "key": "155",
+      "source": "campaign",
+      "originalIndex": 155,
+      "seeds": [
+        "v3magicsort_v3magicsort155_difficulty2-4",
+        "v3magicsort_v3magicsort155_difficulty2-5",
+        "v3magicsort_v3magicsort155_difficulty2-1",
+        "v3magicsort_v3magicsort155_difficulty2-3",
+        "v3magicsort_v3magicsort155_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 184
+    },
+    {
+      "key": "156",
+      "source": "campaign",
+      "originalIndex": 156,
+      "seeds": [
+        "v3magicsort_v3magicsort156_difficulty2-4",
+        "v3magicsort_v3magicsort156_difficulty1-5",
+        "v3magicsort_v3magicsort156_difficulty1-3",
+        "v3magicsort_v3magicsort156_difficulty1-1",
+        "v3magicsort_v3magicsort156_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 185
+    },
+    {
+      "key": "c21",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 21",
+      "seeds": [
+        "daily_daily54_difficulty1-5",
+        "daily_daily54_difficulty1-4",
+        "daily_daily54_difficulty1-3",
+        "daily_daily54_difficulty1-2",
+        "daily_daily54_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 186
+    },
+    {
+      "key": "157",
+      "source": "campaign",
+      "originalIndex": 157,
+      "seeds": [
+        "v3magicsort_v3magicsort157_difficulty3-5",
+        "v3magicsort_v3magicsort157_difficulty4-4",
+        "v3magicsort_v3magicsort157_difficulty3-1",
+        "v3magicsort_v3magicsort157_difficulty3-2",
+        "v3magicsort_v3magicsort157_difficulty4-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 187
+    },
+    {
+      "key": "158",
+      "source": "campaign",
+      "originalIndex": 158,
+      "seeds": [
+        "paywallms_paywallms158_difficulty2-17",
+        "paywallms_paywallms158_difficulty1-16",
+        "paywallms_paywallms158_difficulty2-15",
+        "paywallms_paywallms158_difficulty1-14",
+        "paywallms_paywallms158_difficulty2-13"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 188
+    },
+    {
+      "key": "159",
+      "source": "campaign",
+      "originalIndex": 159,
+      "seeds": [
+        "paywallms_paywallms159_difficulty6-21",
+        "paywallms_paywallms159_difficulty5-30",
+        "paywallms_paywallms159_difficulty5-29",
+        "paywallms_paywallms159_difficulty5-27",
+        "paywallms_paywallms159_difficulty5-26"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 189
+    },
+    {
+      "key": "160",
+      "source": "campaign",
+      "originalIndex": 160,
+      "seeds": [
+        "v3magicsort_v3magicsort160_difficulty2-4",
+        "v3magicsort_v3magicsort160_difficulty2-5",
+        "v3magicsort_v3magicsort160_difficulty2-3",
+        "v3magicsort_v3magicsort160_difficulty2-2",
+        "v3magicsort_v3magicsort160_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 190
+    },
+    {
+      "key": "c22",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 22",
+      "seeds": [
+        "daily_daily12_difficulty5-10",
+        "daily_daily12_difficulty5-9",
+        "daily_daily12_difficulty5-8",
+        "daily_daily12_difficulty5-7",
+        "daily_daily12_difficulty5-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 191
+    },
+    {
+      "key": "161",
+      "source": "campaign",
+      "originalIndex": 161,
+      "seeds": [
+        "v5ms_v5ms161_difficulty3-3",
+        "v5ms_v5ms161_difficulty3-1",
+        "v5ms_v5ms161_difficulty3-4",
+        "v5ms_v5ms161_difficulty3-5",
+        "v5ms_v5ms161_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 192
+    },
+    {
+      "key": "162",
+      "source": "campaign",
+      "originalIndex": 162,
+      "seeds": [
+        "v3magicsort_v3magicsort162_difficulty4-5",
+        "v3magicsort_v3magicsort162_difficulty3-4",
+        "v3magicsort_v3magicsort162_difficulty4-2",
+        "v3magicsort_v3magicsort162_difficulty3-3",
+        "v3magicsort_v3magicsort162_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 193
+    },
+    {
+      "key": "163",
+      "source": "campaign",
+      "originalIndex": 163,
+      "seeds": [
+        "v3magicsort_v3magicsort163_difficulty4-5",
+        "v3magicsort_v3magicsort163_difficulty2-2",
+        "v3magicsort_v3magicsort163_difficulty5-4",
+        "v3magicsort_v3magicsort163_difficulty5-1",
+        "v3magicsort_v3magicsort163_difficulty5-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 194
+    },
+    {
+      "key": "c23",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 23",
+      "seeds": [
+        "daily_daily10_difficulty5-10",
+        "daily_daily10_difficulty5-9",
+        "daily_daily10_difficulty5-8",
+        "daily_daily10_difficulty5-7",
+        "daily_daily10_difficulty5-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 195
+    },
+    {
+      "key": "164",
+      "source": "campaign",
+      "originalIndex": 164,
+      "seeds": [
+        "v3magicsort_v3magicsort164_difficulty5-5",
+        "v3magicsort_v3magicsort164_difficulty5-3",
+        "v3magicsort_v3magicsort164_difficulty5-2",
+        "v3magicsort_v3magicsort164_difficulty5-4",
+        "v3magicsort_v3magicsort164_difficulty5-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 196
+    },
+    {
+      "key": "165",
+      "source": "campaign",
+      "originalIndex": 165,
+      "seeds": [
+        "v3magicsort_v3magicsort165_difficulty2-5",
+        "v3magicsort_v3magicsort165_difficulty3-4",
+        "v3magicsort_v3magicsort165_difficulty2-3",
+        "v3magicsort_v3magicsort165_difficulty2-2",
+        "v3magicsort_v3magicsort165_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 197
+    },
+    {
+      "key": "166",
+      "source": "campaign",
+      "originalIndex": 166,
+      "seeds": [
+        "v3magicsort_v3magicsort166_difficulty3-5",
+        "v3magicsort_v3magicsort166_difficulty4-4",
+        "v3magicsort_v3magicsort166_difficulty4-2",
+        "v3magicsort_v3magicsort166_difficulty3-3",
+        "v3magicsort_v3magicsort166_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 198
+    },
+    {
+      "key": "167",
+      "source": "campaign",
+      "originalIndex": 167,
+      "seeds": [
+        "v3magicsort_v3magicsort167_difficulty3-5",
+        "v3magicsort_v3magicsort167_difficulty3-2",
+        "v3magicsort_v3magicsort167_difficulty3-4",
+        "v3magicsort_v3magicsort167_difficulty3-1",
+        "v3magicsort_v3magicsort167_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 199
+    },
+    {
+      "key": "c24",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 24",
+      "seeds": [
+        "daily_daily64_difficulty1-5",
+        "daily_daily64_difficulty1-4",
+        "daily_daily64_difficulty1-3",
+        "daily_daily64_difficulty1-2",
+        "daily_daily64_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 200
+    },
+    {
+      "key": "168",
+      "source": "campaign",
+      "originalIndex": 168,
+      "seeds": [
+        "v3magicsort_v3magicsort168_difficulty3-5",
+        "v3magicsort_v3magicsort168_difficulty3-2",
+        "v3magicsort_v3magicsort168_difficulty3-3",
+        "v3magicsort_v3magicsort168_difficulty3-1",
+        "v3magicsort_v3magicsort168_difficulty2-4"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 201
+    },
+    {
+      "key": "169",
+      "source": "campaign",
+      "originalIndex": 169,
+      "seeds": [
+        "v3magicsort_v3magicsort169_difficulty5-5",
+        "v3magicsort_v3magicsort169_difficulty4-4",
+        "v3magicsort_v3magicsort169_difficulty5-1",
+        "v3magicsort_v3magicsort169_difficulty5-2",
+        "v3magicsort_v3magicsort169_difficulty5-3"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 202
+    },
+    {
+      "key": "170",
+      "source": "campaign",
+      "originalIndex": 170,
+      "seeds": [
+        "v3magicsort_v3magicsort170_difficulty3-5",
+        "v3magicsort_v3magicsort170_difficulty2-4",
+        "v3magicsort_v3magicsort170_difficulty2-3",
+        "v3magicsort_v3magicsort170_difficulty2-2",
+        "v3magicsort_v3magicsort170_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 203
+    },
+    {
+      "key": "c28",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 28",
+      "seeds": [
+        "daily_daily82_difficulty1-5",
+        "daily_daily82_difficulty1-4",
+        "daily_daily82_difficulty1-3",
+        "daily_daily82_difficulty1-2",
+        "daily_daily82_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 48,
+      "colours": 4,
+      "difficulty": 0.4721,
+      "number": 204
+    },
+    {
+      "key": "171",
+      "source": "campaign",
+      "originalIndex": 171,
+      "seeds": [
+        "v5ms_v5ms171_difficulty3-3",
+        "v5ms_v5ms171_difficulty3-2",
+        "v5ms_v5ms171_difficulty3-1",
+        "v5ms_v5ms171_difficulty3-5",
+        "v5ms_v5ms171_difficulty3-4"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 205
+    },
+    {
+      "key": "172",
+      "source": "campaign",
+      "originalIndex": 172,
+      "seeds": [
+        "v3magicsort_v3magicsort172_difficulty4-5",
+        "v3magicsort_v3magicsort172_difficulty4-3",
+        "v3magicsort_v3magicsort172_difficulty4-4",
+        "v3magicsort_v3magicsort172_difficulty4-2",
+        "v3magicsort_v3magicsort172_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 206
+    },
+    {
+      "key": "173",
+      "source": "campaign",
+      "originalIndex": 173,
+      "seeds": [
+        "v3magicsort_v3magicsort173_difficulty4-4",
+        "v3magicsort_v3magicsort173_difficulty4-5",
+        "v3magicsort_v3magicsort173_difficulty5-2",
+        "v3magicsort_v3magicsort173_difficulty4-1",
+        "v3magicsort_v3magicsort173_difficulty5-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 207
+    },
+    {
+      "key": "174",
+      "source": "campaign",
+      "originalIndex": 174,
+      "seeds": [
+        "v3magicsort_v3magicsort174_difficulty5-5",
+        "v3magicsort_v3magicsort174_difficulty5-4",
+        "v3magicsort_v3magicsort174_difficulty5-1",
+        "v3magicsort_v3magicsort174_difficulty4-2",
+        "v3magicsort_v3magicsort174_difficulty5-3"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 208
+    },
+    {
+      "key": "p2",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 2",
+      "seeds": [
+        "daily_daily44_difficulty4-5",
+        "daily_daily44_difficulty5-4",
+        "daily_daily44_difficulty4-3",
+        "daily_daily44_difficulty5-2",
+        "daily_daily44_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 209
+    },
+    {
+      "key": "175",
+      "source": "campaign",
+      "originalIndex": 175,
+      "seeds": [
+        "v3magicsort_v3magicsort175_difficulty2-4",
+        "v3magicsort_v3magicsort175_difficulty2-5",
+        "v3magicsort_v3magicsort175_difficulty2-2",
+        "v3magicsort_v3magicsort175_difficulty3-3",
+        "v3magicsort_v3magicsort175_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 210
+    },
+    {
+      "key": "176",
+      "source": "campaign",
+      "originalIndex": 176,
+      "seeds": [
+        "v3magicsort_v3magicsort176_difficulty3-4",
+        "v3magicsort_v3magicsort176_difficulty4-5",
+        "v3magicsort_v3magicsort176_difficulty4-1",
+        "v3magicsort_v3magicsort176_difficulty3-3",
+        "v3magicsort_v3magicsort176_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 211
+    },
+    {
+      "key": "177",
+      "source": "campaign",
+      "originalIndex": 177,
+      "seeds": [
+        "paywallms_paywallms177_difficulty2-10",
+        "paywallms_paywallms177_difficulty2-9",
+        "paywallms_paywallms177_difficulty2-8",
+        "paywallms_paywallms177_difficulty1-7",
+        "paywallms_paywallms177_difficulty2-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 212
+    },
+    {
+      "key": "178",
+      "source": "campaign",
+      "originalIndex": 178,
+      "seeds": [
+        "v3magicsort_v3magicsort178_difficulty2-5",
+        "v3magicsort_v3magicsort178_difficulty3-3",
+        "v3magicsort_v3magicsort178_difficulty2-4",
+        "v3magicsort_v3magicsort178_difficulty2-1",
+        "v3magicsort_v3magicsort178_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 213
+    },
+    {
+      "key": "p4",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 4",
+      "seeds": [
+        "daily_daily50_difficulty5-5",
+        "daily_daily50_difficulty4-4",
+        "daily_daily50_difficulty4-3",
+        "daily_daily50_difficulty4-2",
+        "daily_daily50_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 214
+    },
+    {
+      "key": "179",
+      "source": "campaign",
+      "originalIndex": 179,
+      "seeds": [
+        "v2paywallms_v2paywallms179_difficulty5-5",
+        "v2paywallms_v2paywallms179_difficulty5-4",
+        "v2paywallms_v2paywallms179_difficulty5-3",
+        "v2paywallms_v2paywallms179_difficulty5-2",
+        "v2paywallms_v2paywallms179_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 215
+    },
+    {
+      "key": "180",
+      "source": "campaign",
+      "originalIndex": 180,
+      "seeds": [
+        "v3magicsort_v3magicsort180_difficulty2-5",
+        "v3magicsort_v3magicsort180_difficulty3-4",
+        "v3magicsort_v3magicsort180_difficulty3-3",
+        "v3magicsort_v3magicsort180_difficulty2-2",
+        "v3magicsort_v3magicsort180_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 216
+    },
+    {
+      "key": "181",
+      "source": "campaign",
+      "originalIndex": 181,
+      "seeds": [
+        "v3magicsort_v3magicsort181_difficulty4-5",
+        "v3magicsort_v3magicsort181_difficulty4-4",
+        "v3magicsort_v3magicsort181_difficulty3-1",
+        "v3magicsort_v3magicsort181_difficulty4-2",
+        "v3magicsort_v3magicsort181_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 217
+    },
+    {
+      "key": "182",
+      "source": "campaign",
+      "originalIndex": 182,
+      "seeds": [
+        "v3magicsort_v3magicsort182_difficulty4-5",
+        "v3magicsort_v3magicsort182_difficulty4-4",
+        "v3magicsort_v3magicsort182_difficulty4-2",
+        "v3magicsort_v3magicsort182_difficulty4-1",
+        "v3magicsort_v3magicsort182_difficulty4-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 218
+    },
+    {
+      "key": "183",
+      "source": "campaign",
+      "originalIndex": 183,
+      "seeds": [
+        "v3magicsort_v3magicsort183_difficulty4-5",
+        "v3magicsort_v3magicsort183_difficulty3-4",
+        "v3magicsort_v3magicsort183_difficulty4-3",
+        "v3magicsort_v3magicsort183_difficulty3-1",
+        "v3magicsort_v3magicsort183_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 219
+    },
+    {
+      "key": "p7",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 7",
+      "seeds": [
+        "daily_daily21_difficulty2-10",
+        "daily_daily21_difficulty1-9",
+        "daily_daily21_difficulty1-8",
+        "daily_daily21_difficulty3-7",
+        "daily_daily21_difficulty2-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 220
+    },
+    {
+      "key": "184",
+      "source": "campaign",
+      "originalIndex": 184,
+      "seeds": [
+        "v3magicsort_v3magicsort184_difficulty5-5",
+        "v3magicsort_v3magicsort184_difficulty5-4",
+        "v3magicsort_v3magicsort184_difficulty5-1",
+        "v3magicsort_v3magicsort184_difficulty5-3",
+        "v3magicsort_v3magicsort184_difficulty5-2"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 221
+    },
+    {
+      "key": "185",
+      "source": "campaign",
+      "originalIndex": 185,
+      "seeds": [
+        "v3magicsort_v3magicsort185_difficulty2-4",
+        "v3magicsort_v3magicsort185_difficulty3-5",
+        "v3magicsort_v3magicsort185_difficulty4-1",
+        "v3magicsort_v3magicsort185_difficulty3-2",
+        "v3magicsort_v3magicsort185_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 222
+    },
+    {
+      "key": "186",
+      "source": "campaign",
+      "originalIndex": 186,
+      "seeds": [
+        "v3magicsort_v3magicsort186_difficulty4-4",
+        "v3magicsort_v3magicsort186_difficulty2-5",
+        "v3magicsort_v3magicsort186_difficulty4-1",
+        "v3magicsort_v3magicsort186_difficulty3-3",
+        "v3magicsort_v3magicsort186_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 223
+    },
+    {
+      "key": "187",
+      "source": "campaign",
+      "originalIndex": 187,
+      "seeds": [
+        "paywallms_paywallms187_difficulty1-10",
+        "paywallms_paywallms187_difficulty1-9",
+        "paywallms_paywallms187_difficulty1-8",
+        "paywallms_paywallms187_difficulty1-7",
+        "paywallms_paywallms187_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 224
+    },
+    {
+      "key": "188",
+      "source": "campaign",
+      "originalIndex": 188,
+      "seeds": [
+        "v3magicsort_v3magicsort188_difficulty2-4",
+        "v3magicsort_v3magicsort188_difficulty3-3",
+        "v3magicsort_v3magicsort188_difficulty4-5",
+        "v3magicsort_v3magicsort188_difficulty4-1",
+        "v3magicsort_v3magicsort188_difficulty4-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 225
+    },
+    {
+      "key": "p8",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 8",
+      "seeds": [
+        "daily_daily42_difficulty5-5",
+        "daily_daily42_difficulty4-4",
+        "daily_daily42_difficulty5-3",
+        "daily_daily42_difficulty4-2",
+        "daily_daily42_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 226
+    },
+    {
+      "key": "189",
+      "source": "campaign",
+      "originalIndex": 189,
+      "seeds": [
+        "v3magicsort_v3magicsort189_difficulty5-5",
+        "v3magicsort_v3magicsort189_difficulty5-3",
+        "v3magicsort_v3magicsort189_difficulty5-2",
+        "v3magicsort_v3magicsort189_difficulty5-4",
+        "v3magicsort_v3magicsort189_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 227
+    },
+    {
+      "key": "190",
+      "source": "campaign",
+      "originalIndex": 190,
+      "seeds": [
+        "v3magicsort_v3magicsort190_difficulty2-5",
+        "v3magicsort_v3magicsort190_difficulty2-4",
+        "v3magicsort_v3magicsort190_difficulty4-3",
+        "v3magicsort_v3magicsort190_difficulty4-2",
+        "v3magicsort_v3magicsort190_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 228
+    },
+    {
+      "key": "191",
+      "source": "campaign",
+      "originalIndex": 191,
+      "seeds": [
+        "v3magicsort_v3magicsort191_difficulty4-4",
+        "v3magicsort_v3magicsort191_difficulty2-5",
+        "v3magicsort_v3magicsort191_difficulty2-2",
+        "v3magicsort_v3magicsort191_difficulty4-3",
+        "v3magicsort_v3magicsort191_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 229
+    },
+    {
+      "key": "192",
+      "source": "campaign",
+      "originalIndex": 192,
+      "seeds": [
+        "paywallms_paywallms192_difficulty1-10",
+        "paywallms_paywallms192_difficulty2-9",
+        "paywallms_paywallms192_difficulty1-8",
+        "paywallms_paywallms192_difficulty1-7",
+        "paywallms_paywallms192_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 230
+    },
+    {
+      "key": "193",
+      "source": "campaign",
+      "originalIndex": 193,
+      "seeds": [
+        "paywallms_paywallms193_difficulty2-5",
+        "paywallms_paywallms193_difficulty2-4",
+        "paywallms_paywallms193_difficulty2-3",
+        "paywallms_paywallms193_difficulty2-2",
+        "paywallms_paywallms193_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 231
+    },
+    {
+      "key": "p10",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 10",
+      "seeds": [
+        "daily_daily32_difficulty5-5",
+        "daily_daily32_difficulty4-4",
+        "daily_daily32_difficulty4-3",
+        "daily_daily32_difficulty4-2",
+        "daily_daily32_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 232
+    },
+    {
+      "key": "194",
+      "source": "campaign",
+      "originalIndex": 194,
+      "seeds": [
+        "v3magicsort_v3magicsort194_difficulty5-4",
+        "v3magicsort_v3magicsort194_difficulty5-5",
+        "v3magicsort_v3magicsort194_difficulty5-2",
+        "v3magicsort_v3magicsort194_difficulty5-1",
+        "v3magicsort_v3magicsort194_difficulty5-3"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 233
+    },
+    {
+      "key": "195",
+      "source": "campaign",
+      "originalIndex": 195,
+      "seeds": [
+        "v3magicsort_v3magicsort195_difficulty3-5",
+        "v3magicsort_v3magicsort195_difficulty4-4",
+        "v3magicsort_v3magicsort195_difficulty3-3",
+        "v3magicsort_v3magicsort195_difficulty3-2",
+        "v3magicsort_v3magicsort195_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 234
+    },
+    {
+      "key": "196",
+      "source": "campaign",
+      "originalIndex": 196,
+      "seeds": [
+        "paywallms_paywallms196_difficulty2-10",
+        "paywallms_paywallms196_difficulty2-9",
+        "paywallms_paywallms196_difficulty2-8",
+        "paywallms_paywallms196_difficulty1-7",
+        "paywallms_paywallms196_difficulty2-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 235
+    },
+    {
+      "key": "197",
+      "source": "campaign",
+      "originalIndex": 197,
+      "seeds": [
+        "paywallms_paywallms197_difficulty2-5",
+        "paywallms_paywallms197_difficulty2-4",
+        "paywallms_paywallms197_difficulty2-3",
+        "paywallms_paywallms197_difficulty2-2",
+        "paywallms_paywallms197_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 236
+    },
+    {
+      "key": "198",
+      "source": "campaign",
+      "originalIndex": 198,
+      "seeds": [
+        "v3magicsort_v3magicsort198_difficulty1-5",
+        "v3magicsort_v3magicsort198_difficulty1-4",
+        "v3magicsort_v3magicsort198_difficulty1-2",
+        "v3magicsort_v3magicsort198_difficulty1-1",
+        "v3magicsort_v3magicsort198_difficulty1-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 237
+    },
+    {
+      "key": "p12",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 12",
+      "seeds": [
+        "daily_daily22_difficulty5-5",
+        "daily_daily22_difficulty4-4",
+        "daily_daily22_difficulty4-3",
+        "daily_daily22_difficulty5-2",
+        "daily_daily22_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 238
+    },
+    {
+      "key": "199",
+      "source": "campaign",
+      "originalIndex": 199,
+      "seeds": [
+        "paywallms_paywallms199_difficulty5-15",
+        "paywallms_paywallms199_difficulty5-14",
+        "paywallms_paywallms199_difficulty5-13",
+        "paywallms_paywallms199_difficulty5-12",
+        "paywallms_paywallms199_difficulty5-11"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 239
+    },
+    {
+      "key": "200",
+      "source": "campaign",
+      "originalIndex": 200,
+      "seeds": [
+        "v3magicsort_v3magicsort200_difficulty3-5",
+        "v3magicsort_v3magicsort200_difficulty2-4",
+        "v3magicsort_v3magicsort200_difficulty2-1",
+        "v3magicsort_v3magicsort200_difficulty2-2",
+        "v3magicsort_v3magicsort200_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 240
+    },
+    {
+      "key": "201",
+      "source": "campaign",
+      "originalIndex": 201,
+      "seeds": [
+        "v3magicsort_v3magicsort201_difficulty3-5",
+        "v3magicsort_v3magicsort201_difficulty4-4",
+        "v3magicsort_v3magicsort201_difficulty3-3",
+        "v3magicsort_v3magicsort201_difficulty4-2",
+        "v3magicsort_v3magicsort201_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 241
+    },
+    {
+      "key": "202",
+      "source": "campaign",
+      "originalIndex": 202,
+      "seeds": [
+        "paywallms_paywallms202_difficulty2-5",
+        "paywallms_paywallms202_difficulty2-4",
+        "paywallms_paywallms202_difficulty2-3",
+        "paywallms_paywallms202_difficulty2-2",
+        "paywallms_paywallms202_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 242
+    },
+    {
+      "key": "p13",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 13",
+      "seeds": [
+        "daily_daily6_difficulty5-10",
+        "daily_daily6_difficulty5-9",
+        "daily_daily6_difficulty5-8",
+        "daily_daily6_difficulty5-7",
+        "daily_daily6_difficulty5-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 243
+    },
+    {
+      "key": "203",
+      "source": "campaign",
+      "originalIndex": 203,
+      "seeds": [
+        "v3magicsort_v3magicsort203_difficulty4-4",
+        "v3magicsort_v3magicsort203_difficulty3-3",
+        "v3magicsort_v3magicsort203_difficulty4-5",
+        "v3magicsort_v3magicsort203_difficulty4-1",
+        "v3magicsort_v3magicsort203_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 244
+    },
+    {
+      "key": "204",
+      "source": "campaign",
+      "originalIndex": 204,
+      "seeds": [
+        "v3magicsort_v3magicsort204_difficulty5-5",
+        "v3magicsort_v3magicsort204_difficulty7-3",
+        "v3magicsort_v3magicsort204_difficulty6-4",
+        "v3magicsort_v3magicsort204_difficulty7-2",
+        "v3magicsort_v3magicsort204_difficulty5-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 245
+    },
+    {
+      "key": "205",
+      "source": "campaign",
+      "originalIndex": 205,
+      "seeds": [
+        "v3magicsort_v3magicsort205_difficulty1-5",
+        "v3magicsort_v3magicsort205_difficulty1-4",
+        "v3magicsort_v3magicsort205_difficulty1-1",
+        "v3magicsort_v3magicsort205_difficulty1-3",
+        "v3magicsort_v3magicsort205_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 246
+    },
+    {
+      "key": "206",
+      "source": "campaign",
+      "originalIndex": 206,
+      "seeds": [
+        "paywallms_paywallms206_difficulty2-5",
+        "paywallms_paywallms206_difficulty2-4",
+        "paywallms_paywallms206_difficulty2-3",
+        "paywallms_paywallms206_difficulty2-2",
+        "paywallms_paywallms206_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 247
+    },
+    {
+      "key": "207",
+      "source": "campaign",
+      "originalIndex": 207,
+      "seeds": [
+        "v3magicsort_v3magicsort207_difficulty4-4",
+        "v3magicsort_v3magicsort207_difficulty4-5",
+        "v3magicsort_v3magicsort207_difficulty4-3",
+        "v3magicsort_v3magicsort207_difficulty4-2",
+        "v3magicsort_v3magicsort207_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 248
+    },
+    {
+      "key": "p14",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 14",
+      "seeds": [
+        "daily_daily23_difficulty3-5",
+        "daily_daily23_difficulty2-4",
+        "daily_daily23_difficulty2-3",
+        "daily_daily23_difficulty2-2",
+        "daily_daily23_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 249
+    },
+    {
+      "key": "208",
+      "source": "campaign",
+      "originalIndex": 208,
+      "seeds": [
+        "v3magicsort_v3magicsort208_difficulty3-4",
+        "v3magicsort_v3magicsort208_difficulty4-5",
+        "v3magicsort_v3magicsort208_difficulty4-3",
+        "v3magicsort_v3magicsort208_difficulty4-2",
+        "v3magicsort_v3magicsort208_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 250
+    },
+    {
+      "key": "209",
+      "source": "campaign",
+      "originalIndex": 209,
+      "seeds": [
+        "v3magicsort_v3magicsort209_difficulty7-5",
+        "v3magicsort_v3magicsort209_difficulty7-2",
+        "v3magicsort_v3magicsort209_difficulty7-3",
+        "v3magicsort_v3magicsort209_difficulty7-4",
+        "v3magicsort_v3magicsort209_difficulty7-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 251
+    },
+    {
+      "key": "210",
+      "source": "campaign",
+      "originalIndex": 210,
+      "seeds": [
+        "v3magicsort_v3magicsort210_difficulty3-5",
+        "v3magicsort_v3magicsort210_difficulty3-4",
+        "v3magicsort_v3magicsort210_difficulty4-1",
+        "v3magicsort_v3magicsort210_difficulty3-2",
+        "v3magicsort_v3magicsort210_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 252
+    },
+    {
+      "key": "211",
+      "source": "campaign",
+      "originalIndex": 211,
+      "seeds": [
+        "v3magicsort_v3magicsort211_difficulty4-5",
+        "v3magicsort_v3magicsort211_difficulty4-4",
+        "v3magicsort_v3magicsort211_difficulty4-1",
+        "v3magicsort_v3magicsort211_difficulty3-3",
+        "v3magicsort_v3magicsort211_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 253
+    },
+    {
+      "key": "212",
+      "source": "campaign",
+      "originalIndex": 212,
+      "seeds": [
+        "v3magicsort_v3magicsort212_difficulty4-4",
+        "v3magicsort_v3magicsort212_difficulty4-5",
+        "v3magicsort_v3magicsort212_difficulty4-1",
+        "v3magicsort_v3magicsort212_difficulty4-3",
+        "v3magicsort_v3magicsort212_difficulty4-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 254
+    },
+    {
+      "key": "p16",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 16",
+      "seeds": [
+        "daily_daily29_difficulty2-5",
+        "daily_daily29_difficulty2-4",
+        "daily_daily29_difficulty2-3",
+        "daily_daily29_difficulty1-2",
+        "daily_daily29_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 255
+    },
+    {
+      "key": "213",
+      "source": "campaign",
+      "originalIndex": 213,
+      "seeds": [
+        "v3magicsort_v3magicsort213_difficulty5-5",
+        "v3magicsort_v3magicsort213_difficulty5-4",
+        "v3magicsort_v3magicsort213_difficulty5-1",
+        "v3magicsort_v3magicsort213_difficulty5-3",
+        "v3magicsort_v3magicsort213_difficulty4-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 256
+    },
+    {
+      "key": "214",
+      "source": "campaign",
+      "originalIndex": 214,
+      "seeds": [
+        "v3magicsort_v3magicsort214_difficulty5-4",
+        "v3magicsort_v3magicsort214_difficulty5-5",
+        "v3magicsort_v3magicsort214_difficulty5-2",
+        "v3magicsort_v3magicsort214_difficulty5-1",
+        "v3magicsort_v3magicsort214_difficulty5-3"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 257
+    },
+    {
+      "key": "215",
+      "source": "campaign",
+      "originalIndex": 215,
+      "seeds": [
+        "v3magicsort_v3magicsort215_difficulty4-5",
+        "v3magicsort_v3magicsort215_difficulty3-4",
+        "v3magicsort_v3magicsort215_difficulty3-2",
+        "v3magicsort_v3magicsort215_difficulty2-3",
+        "v3magicsort_v3magicsort215_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 258
+    },
+    {
+      "key": "216",
+      "source": "campaign",
+      "originalIndex": 216,
+      "seeds": [
+        "paywallms_paywallms216_difficulty1-5",
+        "paywallms_paywallms216_difficulty2-4",
+        "paywallms_paywallms216_difficulty2-3",
+        "paywallms_paywallms216_difficulty2-2",
+        "paywallms_paywallms216_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 259
+    },
+    {
+      "key": "217",
+      "source": "campaign",
+      "originalIndex": 217,
+      "seeds": [
+        "v3magicsort_v3magicsort217_difficulty4-4",
+        "v3magicsort_v3magicsort217_difficulty3-5",
+        "v3magicsort_v3magicsort217_difficulty4-3",
+        "v3magicsort_v3magicsort217_difficulty4-2",
+        "v3magicsort_v3magicsort217_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 260
+    },
+    {
+      "key": "p17",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 17",
+      "seeds": [
+        "daily_daily4_difficulty5-10",
+        "daily_daily4_difficulty5-9",
+        "daily_daily4_difficulty5-8",
+        "daily_daily4_difficulty5-7",
+        "daily_daily4_difficulty5-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 261
+    },
+    {
+      "key": "218",
+      "source": "campaign",
+      "originalIndex": 218,
+      "seeds": [
+        "v3magicsort_v3magicsort218_difficulty4-4",
+        "v3magicsort_v3magicsort218_difficulty4-3",
+        "v3magicsort_v3magicsort218_difficulty4-5",
+        "v3magicsort_v3magicsort218_difficulty4-2",
+        "v3magicsort_v3magicsort218_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 262
+    },
+    {
+      "key": "219",
+      "source": "campaign",
+      "originalIndex": 219,
+      "seeds": [
+        "v2paywallms_v2paywallms219_difficulty6-6",
+        "v2paywallms_v2paywallms219_difficulty5-4",
+        "v2paywallms_v2paywallms219_difficulty5-3",
+        "v2paywallms_v2paywallms219_difficulty5-2",
+        "v2paywallms_v2paywallms219_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 263
+    },
+    {
+      "key": "220",
+      "source": "campaign",
+      "originalIndex": 220,
+      "seeds": [
+        "v3magicsort_v3magicsort205_difficulty1-5",
+        "v3magicsort_v3magicsort205_difficulty1-4",
+        "v3magicsort_v3magicsort205_difficulty1-1",
+        "v3magicsort_v3magicsort205_difficulty1-3",
+        "v3magicsort_v3magicsort205_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 264
+    },
+    {
+      "key": "221",
+      "source": "campaign",
+      "originalIndex": 221,
+      "seeds": [
+        "v3magicsort_v3magicsort181_difficulty4-5",
+        "v3magicsort_v3magicsort181_difficulty4-4",
+        "v3magicsort_v3magicsort181_difficulty3-1",
+        "v3magicsort_v3magicsort181_difficulty4-2",
+        "v3magicsort_v3magicsort181_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 265
+    },
+    {
+      "key": "222",
+      "source": "campaign",
+      "originalIndex": 222,
+      "seeds": [
+        "v3magicsort_v3magicsort182_difficulty4-5",
+        "v3magicsort_v3magicsort182_difficulty4-4",
+        "v3magicsort_v3magicsort182_difficulty4-2",
+        "v3magicsort_v3magicsort182_difficulty4-1",
+        "v3magicsort_v3magicsort182_difficulty4-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 266
+    },
+    {
+      "key": "p18",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 18",
+      "seeds": [
+        "daily_daily40_difficulty4-5",
+        "daily_daily40_difficulty4-4",
+        "daily_daily40_difficulty4-3",
+        "daily_daily40_difficulty4-2",
+        "daily_daily40_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 267
+    },
+    {
+      "key": "223",
+      "source": "campaign",
+      "originalIndex": 223,
+      "seeds": [
+        "v3magicsort_v3magicsort183_difficulty4-5",
+        "v3magicsort_v3magicsort183_difficulty3-4",
+        "v3magicsort_v3magicsort183_difficulty4-3",
+        "v3magicsort_v3magicsort183_difficulty3-1",
+        "v3magicsort_v3magicsort183_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 268
+    },
+    {
+      "key": "224",
+      "source": "campaign",
+      "originalIndex": 224,
+      "seeds": [
+        "v3magicsort_v3magicsort184_difficulty5-5",
+        "v3magicsort_v3magicsort184_difficulty5-4",
+        "v3magicsort_v3magicsort184_difficulty5-1",
+        "v3magicsort_v3magicsort184_difficulty5-3",
+        "v3magicsort_v3magicsort184_difficulty5-2"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 269
+    },
+    {
+      "key": "225",
+      "source": "campaign",
+      "originalIndex": 225,
+      "seeds": [
+        "v3magicsort_v3magicsort140_difficulty2-5",
+        "v3magicsort_v3magicsort140_difficulty2-4",
+        "v3magicsort_v3magicsort140_difficulty2-3",
+        "v3magicsort_v3magicsort140_difficulty2-1",
+        "v3magicsort_v3magicsort140_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 270
+    },
+    {
+      "key": "226",
+      "source": "campaign",
+      "originalIndex": 226,
+      "seeds": [
+        "v3magicsort_v3magicsort126_difficulty2-5",
+        "v3magicsort_v3magicsort126_difficulty3-4",
+        "v3magicsort_v3magicsort126_difficulty3-3",
+        "v3magicsort_v3magicsort126_difficulty3-2",
+        "v3magicsort_v3magicsort126_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 271
+    },
+    {
+      "key": "p19",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 19",
+      "seeds": [
+        "daily_daily24_difficulty4-5",
+        "daily_daily24_difficulty4-4",
+        "daily_daily24_difficulty5-3",
+        "daily_daily24_difficulty4-2",
+        "daily_daily24_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 272
+    },
+    {
+      "key": "227",
+      "source": "campaign",
+      "originalIndex": 227,
+      "seeds": [
+        "v3magicsort_v3magicsort127_difficulty4-5",
+        "v3magicsort_v3magicsort127_difficulty4-3",
+        "v3magicsort_v3magicsort127_difficulty4-4",
+        "v3magicsort_v3magicsort127_difficulty4-2",
+        "v3magicsort_v3magicsort127_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 273
+    },
+    {
+      "key": "228",
+      "source": "campaign",
+      "originalIndex": 228,
+      "seeds": [
+        "v3magicsort_v3magicsort128_difficulty4-5",
+        "v3magicsort_v3magicsort128_difficulty3-4",
+        "v3magicsort_v3magicsort128_difficulty3-3",
+        "v3magicsort_v3magicsort128_difficulty3-2",
+        "v3magicsort_v3magicsort128_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 274
+    },
+    {
+      "key": "229",
+      "source": "campaign",
+      "originalIndex": 229,
+      "seeds": [
+        "paywallms_paywallms199_difficulty5-15",
+        "paywallms_paywallms199_difficulty5-14",
+        "paywallms_paywallms199_difficulty5-13",
+        "paywallms_paywallms199_difficulty5-12",
+        "paywallms_paywallms199_difficulty5-11"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 275
+    },
+    {
+      "key": "230",
+      "source": "campaign",
+      "originalIndex": 230,
+      "seeds": [
+        "v3magicsort_v3magicsort195_difficulty3-5",
+        "v3magicsort_v3magicsort195_difficulty4-4",
+        "v3magicsort_v3magicsort195_difficulty3-3",
+        "v3magicsort_v3magicsort195_difficulty3-2",
+        "v3magicsort_v3magicsort195_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 276
+    },
+    {
+      "key": "231",
+      "source": "campaign",
+      "originalIndex": 231,
+      "seeds": [
+        "paywallms_paywallms196_difficulty2-10",
+        "paywallms_paywallms196_difficulty2-9",
+        "paywallms_paywallms196_difficulty2-8",
+        "paywallms_paywallms196_difficulty1-7",
+        "paywallms_paywallms196_difficulty2-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 277
+    },
+    {
+      "key": "p20",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 20",
+      "seeds": [
+        "daily_daily49_difficulty2-5",
+        "daily_daily49_difficulty1-4",
+        "daily_daily49_difficulty2-3",
+        "daily_daily49_difficulty2-2",
+        "daily_daily49_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 278
+    },
+    {
+      "key": "232",
+      "source": "campaign",
+      "originalIndex": 232,
+      "seeds": [
+        "paywallms_paywallms197_difficulty2-5",
+        "paywallms_paywallms197_difficulty2-4",
+        "paywallms_paywallms197_difficulty2-3",
+        "paywallms_paywallms197_difficulty2-2",
+        "paywallms_paywallms197_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 279
+    },
+    {
+      "key": "233",
+      "source": "campaign",
+      "originalIndex": 233,
+      "seeds": [
+        "v3magicsort_v3magicsort198_difficulty1-5",
+        "v3magicsort_v3magicsort198_difficulty1-4",
+        "v3magicsort_v3magicsort198_difficulty1-2",
+        "v3magicsort_v3magicsort198_difficulty1-1",
+        "v3magicsort_v3magicsort198_difficulty1-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 280
+    },
+    {
+      "key": "234",
+      "source": "campaign",
+      "originalIndex": 234,
+      "seeds": [
+        "v3magicsort_v3magicsort144_difficulty5-3",
+        "v3magicsort_v3magicsort144_difficulty5-4",
+        "v3magicsort_v3magicsort144_difficulty5-5",
+        "v3magicsort_v3magicsort144_difficulty5-2",
+        "v3magicsort_v3magicsort144_difficulty5-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 281
+    },
+    {
+      "key": "235",
+      "source": "campaign",
+      "originalIndex": 235,
+      "seeds": [
+        "v3magicsort_v3magicsort165_difficulty2-5",
+        "v3magicsort_v3magicsort165_difficulty3-4",
+        "v3magicsort_v3magicsort165_difficulty2-3",
+        "v3magicsort_v3magicsort165_difficulty2-2",
+        "v3magicsort_v3magicsort165_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 282
+    },
+    {
+      "key": "236",
+      "source": "campaign",
+      "originalIndex": 236,
+      "seeds": [
+        "v3magicsort_v3magicsort166_difficulty3-5",
+        "v3magicsort_v3magicsort166_difficulty4-4",
+        "v3magicsort_v3magicsort166_difficulty4-2",
+        "v3magicsort_v3magicsort166_difficulty3-3",
+        "v3magicsort_v3magicsort166_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 283
+    },
+    {
+      "key": "p23",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 23",
+      "seeds": [
+        "daily_daily31_difficulty2-5",
+        "daily_daily31_difficulty2-4",
+        "daily_daily31_difficulty2-3",
+        "daily_daily31_difficulty1-2",
+        "daily_daily31_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 284
+    },
+    {
+      "key": "237",
+      "source": "campaign",
+      "originalIndex": 237,
+      "seeds": [
+        "v3magicsort_v3magicsort167_difficulty3-5",
+        "v3magicsort_v3magicsort167_difficulty3-2",
+        "v3magicsort_v3magicsort167_difficulty3-4",
+        "v3magicsort_v3magicsort167_difficulty3-1",
+        "v3magicsort_v3magicsort167_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 285
+    },
+    {
+      "key": "238",
+      "source": "campaign",
+      "originalIndex": 238,
+      "seeds": [
+        "v3magicsort_v3magicsort168_difficulty3-5",
+        "v3magicsort_v3magicsort168_difficulty3-2",
+        "v3magicsort_v3magicsort168_difficulty3-3",
+        "v3magicsort_v3magicsort168_difficulty3-1",
+        "v3magicsort_v3magicsort168_difficulty2-4"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 286
+    },
+    {
+      "key": "239",
+      "source": "campaign",
+      "originalIndex": 239,
+      "seeds": [
+        "paywallms_paywallms109_difficulty5-11",
+        "paywallms_paywallms109_difficulty5-10",
+        "paywallms_paywallms109_difficulty5-9",
+        "paywallms_paywallms109_difficulty5-8",
+        "paywallms_paywallms109_difficulty5-7"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 287
+    },
+    {
+      "key": "240",
+      "source": "campaign",
+      "originalIndex": 240,
+      "seeds": [
+        "v3magicsort_v3magicsort145_difficulty2-4",
+        "v3magicsort_v3magicsort145_difficulty2-5",
+        "v3magicsort_v3magicsort145_difficulty2-3",
+        "v3magicsort_v3magicsort145_difficulty2-1",
+        "v3magicsort_v3magicsort145_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 288
+    },
+    {
+      "key": "241",
+      "source": "campaign",
+      "originalIndex": 241,
+      "seeds": [
+        "v3magicsort_v3magicsort146_difficulty4-4",
+        "v3magicsort_v3magicsort146_difficulty3-3",
+        "v3magicsort_v3magicsort146_difficulty4-5",
+        "v3magicsort_v3magicsort146_difficulty4-1",
+        "v3magicsort_v3magicsort146_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 289
+    },
+    {
+      "key": "p24",
+      "source": "daily",
+      "dailyLabel": "Daily (previous month) day 24",
+      "seeds": [
+        "daily_daily20_difficulty5-10",
+        "daily_daily20_difficulty4-9",
+        "daily_daily20_difficulty4-8",
+        "daily_daily20_difficulty4-7",
+        "daily_daily20_difficulty4-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 290
+    },
+    {
+      "key": "242",
+      "source": "campaign",
+      "originalIndex": 242,
+      "seeds": [
+        "paywallms_paywallms147_difficulty2-5",
+        "paywallms_paywallms147_difficulty1-4",
+        "paywallms_paywallms147_difficulty2-3",
+        "paywallms_paywallms147_difficulty2-2",
+        "paywallms_paywallms147_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 291
+    },
+    {
+      "key": "243",
+      "source": "campaign",
+      "originalIndex": 243,
+      "seeds": [
+        "v3magicsort_v3magicsort148_difficulty2-4",
+        "v3magicsort_v3magicsort148_difficulty3-5",
+        "v3magicsort_v3magicsort148_difficulty2-2",
+        "v3magicsort_v3magicsort148_difficulty2-3",
+        "v3magicsort_v3magicsort148_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 292
+    },
+    {
+      "key": "244",
+      "source": "campaign",
+      "originalIndex": 244,
+      "seeds": [
+        "v3magicsort_v3magicsort154_difficulty5-4",
+        "v3magicsort_v3magicsort154_difficulty5-5",
+        "v3magicsort_v3magicsort154_difficulty5-3",
+        "v3magicsort_v3magicsort154_difficulty5-1",
+        "v3magicsort_v3magicsort154_difficulty4-2"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 293
+    },
+    {
+      "key": "245",
+      "source": "campaign",
+      "originalIndex": 245,
+      "seeds": [
+        "v3magicsort_v3magicsort150_difficulty2-5",
+        "v3magicsort_v3magicsort150_difficulty2-3",
+        "v3magicsort_v3magicsort150_difficulty2-4",
+        "v3magicsort_v3magicsort150_difficulty1-2",
+        "v3magicsort_v3magicsort150_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 294
+    },
+    {
+      "key": "246",
+      "source": "campaign",
+      "originalIndex": 246,
+      "seeds": [
+        "paywallms_paywallms151_difficulty2-5",
+        "paywallms_paywallms151_difficulty2-4",
+        "paywallms_paywallms151_difficulty2-3",
+        "paywallms_paywallms151_difficulty2-2",
+        "paywallms_paywallms151_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 295
+    },
+    {
+      "key": "c1",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 1",
+      "seeds": [
+        "daily_daily34_difficulty4-5",
+        "daily_daily34_difficulty4-4",
+        "daily_daily34_difficulty4-3",
+        "daily_daily34_difficulty4-2",
+        "daily_daily34_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 296
+    },
+    {
+      "key": "247",
+      "source": "campaign",
+      "originalIndex": 247,
+      "seeds": [
+        "v3magicsort_v3magicsort152_difficulty4-4",
+        "v3magicsort_v3magicsort152_difficulty4-5",
+        "v3magicsort_v3magicsort152_difficulty4-2",
+        "v3magicsort_v3magicsort152_difficulty4-3",
+        "v3magicsort_v3magicsort152_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 297
+    },
+    {
+      "key": "248",
+      "source": "campaign",
+      "originalIndex": 248,
+      "seeds": [
+        "v3magicsort_v3magicsort153_difficulty4-3",
+        "v3magicsort_v3magicsort153_difficulty3-4",
+        "v3magicsort_v3magicsort153_difficulty4-5",
+        "v3magicsort_v3magicsort153_difficulty4-1",
+        "v3magicsort_v3magicsort153_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 298
+    },
+    {
+      "key": "249",
+      "source": "campaign",
+      "originalIndex": 249,
+      "seeds": [
+        "paywallms_paywallms129_difficulty5-15",
+        "paywallms_paywallms129_difficulty5-14",
+        "paywallms_paywallms129_difficulty5-13",
+        "paywallms_paywallms129_difficulty5-12",
+        "paywallms_paywallms129_difficulty5-11"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 299
+    },
+    {
+      "key": "250",
+      "source": "campaign",
+      "originalIndex": 250,
+      "seeds": [
+        "v3magicsort_v3magicsort180_difficulty2-5",
+        "v3magicsort_v3magicsort180_difficulty3-4",
+        "v3magicsort_v3magicsort180_difficulty3-3",
+        "v3magicsort_v3magicsort180_difficulty2-2",
+        "v3magicsort_v3magicsort180_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 300
+    },
+    {
+      "key": "c5",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 5",
+      "seeds": [
+        "daily_daily27_difficulty2-5",
+        "daily_daily27_difficulty2-4",
+        "daily_daily27_difficulty2-3",
+        "daily_daily27_difficulty2-2",
+        "daily_daily27_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 301
+    },
+    {
+      "key": "251",
+      "source": "campaign",
+      "originalIndex": 251,
+      "seeds": [
+        "paywallms_paywallms206_difficulty2-5",
+        "paywallms_paywallms206_difficulty2-4",
+        "paywallms_paywallms206_difficulty2-3",
+        "paywallms_paywallms206_difficulty2-2",
+        "paywallms_paywallms206_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 302
+    },
+    {
+      "key": "252",
+      "source": "campaign",
+      "originalIndex": 252,
+      "seeds": [
+        "v3magicsort_v3magicsort207_difficulty4-4",
+        "v3magicsort_v3magicsort207_difficulty4-5",
+        "v3magicsort_v3magicsort207_difficulty4-3",
+        "v3magicsort_v3magicsort207_difficulty4-2",
+        "v3magicsort_v3magicsort207_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 303
+    },
+    {
+      "key": "253",
+      "source": "campaign",
+      "originalIndex": 253,
+      "seeds": [
+        "v3magicsort_v3magicsort208_difficulty3-4",
+        "v3magicsort_v3magicsort208_difficulty4-5",
+        "v3magicsort_v3magicsort208_difficulty4-3",
+        "v3magicsort_v3magicsort208_difficulty4-2",
+        "v3magicsort_v3magicsort208_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 304
+    },
+    {
+      "key": "254",
+      "source": "campaign",
+      "originalIndex": 254,
+      "seeds": [
+        "v3magicsort_v3magicsort164_difficulty5-5",
+        "v3magicsort_v3magicsort164_difficulty5-3",
+        "v3magicsort_v3magicsort164_difficulty5-2",
+        "v3magicsort_v3magicsort164_difficulty5-4",
+        "v3magicsort_v3magicsort164_difficulty5-1"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 305
+    },
+    {
+      "key": "255",
+      "source": "campaign",
+      "originalIndex": 255,
+      "seeds": [
+        "v3magicsort_v3magicsort135_difficulty2-4",
+        "v3magicsort_v3magicsort135_difficulty2-5",
+        "v3magicsort_v3magicsort135_difficulty2-2",
+        "v3magicsort_v3magicsort135_difficulty2-3",
+        "v3magicsort_v3magicsort135_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 306
+    },
+    {
+      "key": "c6",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 6",
+      "seeds": [
+        "daily_daily36_difficulty4-5",
+        "daily_daily36_difficulty5-4",
+        "daily_daily36_difficulty5-3",
+        "daily_daily36_difficulty5-2",
+        "daily_daily36_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 307
+    },
+    {
+      "key": "256",
+      "source": "campaign",
+      "originalIndex": 256,
+      "seeds": [
+        "v3magicsort_v3magicsort156_difficulty2-4",
+        "v3magicsort_v3magicsort156_difficulty1-5",
+        "v3magicsort_v3magicsort156_difficulty1-3",
+        "v3magicsort_v3magicsort156_difficulty1-1",
+        "v3magicsort_v3magicsort156_difficulty1-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 308
+    },
+    {
+      "key": "257",
+      "source": "campaign",
+      "originalIndex": 257,
+      "seeds": [
+        "v3magicsort_v3magicsort157_difficulty3-5",
+        "v3magicsort_v3magicsort157_difficulty4-4",
+        "v3magicsort_v3magicsort157_difficulty3-1",
+        "v3magicsort_v3magicsort157_difficulty3-2",
+        "v3magicsort_v3magicsort157_difficulty4-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 309
+    },
+    {
+      "key": "258",
+      "source": "campaign",
+      "originalIndex": 258,
+      "seeds": [
+        "paywallms_paywallms158_difficulty2-17",
+        "paywallms_paywallms158_difficulty1-16",
+        "paywallms_paywallms158_difficulty2-15",
+        "paywallms_paywallms158_difficulty1-14",
+        "paywallms_paywallms158_difficulty2-13"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 310
+    },
+    {
+      "key": "259",
+      "source": "campaign",
+      "originalIndex": 259,
+      "seeds": [
+        "paywallms_paywallms159_difficulty6-21",
+        "paywallms_paywallms159_difficulty5-30",
+        "paywallms_paywallms159_difficulty5-29",
+        "paywallms_paywallms159_difficulty5-27",
+        "paywallms_paywallms159_difficulty5-26"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 311
+    },
+    {
+      "key": "260",
+      "source": "campaign",
+      "originalIndex": 260,
+      "seeds": [
+        "v3magicsort_v3magicsort200_difficulty3-5",
+        "v3magicsort_v3magicsort200_difficulty2-4",
+        "v3magicsort_v3magicsort200_difficulty2-1",
+        "v3magicsort_v3magicsort200_difficulty2-2",
+        "v3magicsort_v3magicsort200_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 312
+    },
+    {
+      "key": "c8",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 8",
+      "seeds": [
+        "daily_daily3_difficulty2-15",
+        "daily_daily3_difficulty2-14",
+        "daily_daily3_difficulty1-13",
+        "daily_daily3_difficulty3-12",
+        "daily_daily3_difficulty3-11"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 313
+    },
+    {
+      "key": "261",
+      "source": "campaign",
+      "originalIndex": 261,
+      "seeds": [
+        "v3magicsort_v3magicsort201_difficulty3-5",
+        "v3magicsort_v3magicsort201_difficulty4-4",
+        "v3magicsort_v3magicsort201_difficulty3-3",
+        "v3magicsort_v3magicsort201_difficulty4-2",
+        "v3magicsort_v3magicsort201_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 314
+    },
+    {
+      "key": "262",
+      "source": "campaign",
+      "originalIndex": 262,
+      "seeds": [
+        "paywallms_paywallms202_difficulty2-5",
+        "paywallms_paywallms202_difficulty2-4",
+        "paywallms_paywallms202_difficulty2-3",
+        "paywallms_paywallms202_difficulty2-2",
+        "paywallms_paywallms202_difficulty1-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 315
+    },
+    {
+      "key": "263",
+      "source": "campaign",
+      "originalIndex": 263,
+      "seeds": [
+        "v3magicsort_v3magicsort203_difficulty4-4",
+        "v3magicsort_v3magicsort203_difficulty3-3",
+        "v3magicsort_v3magicsort203_difficulty4-5",
+        "v3magicsort_v3magicsort203_difficulty4-1",
+        "v3magicsort_v3magicsort203_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 316
+    },
+    {
+      "key": "264",
+      "source": "campaign",
+      "originalIndex": 264,
+      "seeds": [
+        "paywallms_paywallms59_difficulty5-30",
+        "paywallms_paywallms59_difficulty5-29",
+        "paywallms_paywallms59_difficulty5-28",
+        "paywallms_paywallms59_difficulty5-27",
+        "paywallms_paywallms59_difficulty5-26"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 317
+    },
+    {
+      "key": "265",
+      "source": "campaign",
+      "originalIndex": 265,
+      "seeds": [
+        "v3magicsort_v3magicsort160_difficulty2-4",
+        "v3magicsort_v3magicsort160_difficulty2-5",
+        "v3magicsort_v3magicsort160_difficulty2-3",
+        "v3magicsort_v3magicsort160_difficulty2-2",
+        "v3magicsort_v3magicsort160_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 318
+    },
+    {
+      "key": "c14",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 14",
+      "seeds": [
+        "daily_daily19_difficulty1-10",
+        "daily_daily19_difficulty1-9",
+        "daily_daily19_difficulty1-8",
+        "daily_daily19_difficulty1-7",
+        "daily_daily19_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 319
+    },
+    {
+      "key": "266",
+      "source": "campaign",
+      "originalIndex": 266,
+      "seeds": [
+        "v3magicsort_v3magicsort106_difficulty3-5",
+        "v3magicsort_v3magicsort106_difficulty3-4",
+        "v3magicsort_v3magicsort106_difficulty3-3",
+        "v3magicsort_v3magicsort106_difficulty4-1",
+        "v3magicsort_v3magicsort106_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 320
+    },
+    {
+      "key": "267",
+      "source": "campaign",
+      "originalIndex": 267,
+      "seeds": [
+        "v3magicsort_v3magicsort162_difficulty4-5",
+        "v3magicsort_v3magicsort162_difficulty3-4",
+        "v3magicsort_v3magicsort162_difficulty4-2",
+        "v3magicsort_v3magicsort162_difficulty3-3",
+        "v3magicsort_v3magicsort162_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 321
+    },
+    {
+      "key": "268",
+      "source": "campaign",
+      "originalIndex": 268,
+      "seeds": [
+        "v3magicsort_v3magicsort163_difficulty4-5",
+        "v3magicsort_v3magicsort163_difficulty2-2",
+        "v3magicsort_v3magicsort163_difficulty5-4",
+        "v3magicsort_v3magicsort163_difficulty5-1",
+        "v3magicsort_v3magicsort163_difficulty5-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 322
+    },
+    {
+      "key": "269",
+      "source": "campaign",
+      "originalIndex": 269,
+      "seeds": [
+        "v3magicsort_v3magicsort209_difficulty7-5",
+        "v3magicsort_v3magicsort209_difficulty7-2",
+        "v3magicsort_v3magicsort209_difficulty7-3",
+        "v3magicsort_v3magicsort209_difficulty7-4",
+        "v3magicsort_v3magicsort209_difficulty7-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 323
+    },
+    {
+      "key": "270",
+      "source": "campaign",
+      "originalIndex": 270,
+      "seeds": [
+        "v3magicsort_v3magicsort215_difficulty4-5",
+        "v3magicsort_v3magicsort215_difficulty3-4",
+        "v3magicsort_v3magicsort215_difficulty3-2",
+        "v3magicsort_v3magicsort215_difficulty2-3",
+        "v3magicsort_v3magicsort215_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 324
+    },
+    {
+      "key": "c15",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 15",
+      "seeds": [
+        "daily_daily41_difficulty3-5",
+        "daily_daily41_difficulty1-4",
+        "daily_daily41_difficulty1-3",
+        "daily_daily41_difficulty1-2",
+        "daily_daily41_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 325
+    },
+    {
+      "key": "271",
+      "source": "campaign",
+      "originalIndex": 271,
+      "seeds": [
+        "paywallms_paywallms216_difficulty1-5",
+        "paywallms_paywallms216_difficulty2-4",
+        "paywallms_paywallms216_difficulty2-3",
+        "paywallms_paywallms216_difficulty2-2",
+        "paywallms_paywallms216_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 326
+    },
+    {
+      "key": "272",
+      "source": "campaign",
+      "originalIndex": 272,
+      "seeds": [
+        "v3magicsort_v3magicsort217_difficulty4-4",
+        "v3magicsort_v3magicsort217_difficulty3-5",
+        "v3magicsort_v3magicsort217_difficulty4-3",
+        "v3magicsort_v3magicsort217_difficulty4-2",
+        "v3magicsort_v3magicsort217_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 327
+    },
+    {
+      "key": "273",
+      "source": "campaign",
+      "originalIndex": 273,
+      "seeds": [
+        "v3magicsort_v3magicsort124_difficulty4-5",
+        "v3magicsort_v3magicsort124_difficulty3-3",
+        "v3magicsort_v3magicsort124_difficulty4-2",
+        "v3magicsort_v3magicsort124_difficulty3-4",
+        "v3magicsort_v3magicsort124_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 328
+    },
+    {
+      "key": "274",
+      "source": "campaign",
+      "originalIndex": 274,
+      "seeds": [
+        "paywallms_paywallms89_difficulty5-25",
+        "paywallms_paywallms89_difficulty5-24",
+        "paywallms_paywallms89_difficulty5-23",
+        "paywallms_paywallms89_difficulty5-22",
+        "paywallms_paywallms89_difficulty5-21"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 329
+    },
+    {
+      "key": "c16",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 16",
+      "seeds": [
+        "daily_daily39_difficulty2-5",
+        "daily_daily39_difficulty2-4",
+        "daily_daily39_difficulty2-3",
+        "daily_daily39_difficulty1-2",
+        "daily_daily39_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 330
+    },
+    {
+      "key": "275",
+      "source": "campaign",
+      "originalIndex": 275,
+      "seeds": [
+        "v3magicsort_v3magicsort170_difficulty3-5",
+        "v3magicsort_v3magicsort170_difficulty2-4",
+        "v3magicsort_v3magicsort170_difficulty2-3",
+        "v3magicsort_v3magicsort170_difficulty2-2",
+        "v3magicsort_v3magicsort170_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 331
+    },
+    {
+      "key": "276",
+      "source": "campaign",
+      "originalIndex": 276,
+      "seeds": [
+        "v3magicsort_v3magicsort126_difficulty2-5",
+        "v3magicsort_v3magicsort126_difficulty3-4",
+        "v3magicsort_v3magicsort126_difficulty3-3",
+        "v3magicsort_v3magicsort126_difficulty3-2",
+        "v3magicsort_v3magicsort126_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 332
+    },
+    {
+      "key": "277",
+      "source": "campaign",
+      "originalIndex": 277,
+      "seeds": [
+        "v3magicsort_v3magicsort172_difficulty4-5",
+        "v3magicsort_v3magicsort172_difficulty4-3",
+        "v3magicsort_v3magicsort172_difficulty4-4",
+        "v3magicsort_v3magicsort172_difficulty4-2",
+        "v3magicsort_v3magicsort172_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 333
+    },
+    {
+      "key": "278",
+      "source": "campaign",
+      "originalIndex": 278,
+      "seeds": [
+        "v3magicsort_v3magicsort173_difficulty4-4",
+        "v3magicsort_v3magicsort173_difficulty4-5",
+        "v3magicsort_v3magicsort173_difficulty5-2",
+        "v3magicsort_v3magicsort173_difficulty4-1",
+        "v3magicsort_v3magicsort173_difficulty5-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 334
+    },
+    {
+      "key": "279",
+      "source": "campaign",
+      "originalIndex": 279,
+      "seeds": [
+        "paywallms_paywallms219_difficulty5-7",
+        "paywallms_paywallms219_difficulty6-10",
+        "paywallms_paywallms219_difficulty5-9",
+        "paywallms_paywallms219_difficulty5-6",
+        "paywallms_paywallms219_difficulty5-8"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 335
+    },
+    {
+      "key": "c25",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 25",
+      "seeds": [
+        "daily_daily38_difficulty4-5",
+        "daily_daily38_difficulty5-4",
+        "daily_daily38_difficulty5-3",
+        "daily_daily38_difficulty5-2",
+        "daily_daily38_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 336
+    },
+    {
+      "key": "280",
+      "source": "campaign",
+      "originalIndex": 280,
+      "seeds": [
+        "v3magicsort_v3magicsort210_difficulty3-5",
+        "v3magicsort_v3magicsort210_difficulty3-4",
+        "v3magicsort_v3magicsort210_difficulty4-1",
+        "v3magicsort_v3magicsort210_difficulty3-2",
+        "v3magicsort_v3magicsort210_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 337
+    },
+    {
+      "key": "281",
+      "source": "campaign",
+      "originalIndex": 281,
+      "seeds": [
+        "v3magicsort_v3magicsort211_difficulty4-5",
+        "v3magicsort_v3magicsort211_difficulty4-4",
+        "v3magicsort_v3magicsort211_difficulty4-1",
+        "v3magicsort_v3magicsort211_difficulty3-3",
+        "v3magicsort_v3magicsort211_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 338
+    },
+    {
+      "key": "282",
+      "source": "campaign",
+      "originalIndex": 282,
+      "seeds": [
+        "v3magicsort_v3magicsort212_difficulty4-4",
+        "v3magicsort_v3magicsort212_difficulty4-5",
+        "v3magicsort_v3magicsort212_difficulty4-1",
+        "v3magicsort_v3magicsort212_difficulty4-3",
+        "v3magicsort_v3magicsort212_difficulty4-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 339
+    },
+    {
+      "key": "283",
+      "source": "campaign",
+      "originalIndex": 283,
+      "seeds": [
+        "v3magicsort_v3magicsort213_difficulty5-5",
+        "v3magicsort_v3magicsort213_difficulty5-4",
+        "v3magicsort_v3magicsort213_difficulty5-1",
+        "v3magicsort_v3magicsort213_difficulty5-3",
+        "v3magicsort_v3magicsort213_difficulty4-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 340
+    },
+    {
+      "key": "284",
+      "source": "campaign",
+      "originalIndex": 284,
+      "seeds": [
+        "v3magicsort_v3magicsort214_difficulty5-4",
+        "v3magicsort_v3magicsort214_difficulty5-5",
+        "v3magicsort_v3magicsort214_difficulty5-2",
+        "v3magicsort_v3magicsort214_difficulty5-1",
+        "v3magicsort_v3magicsort214_difficulty5-3"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 341
+    },
+    {
+      "key": "c26",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 26",
+      "seeds": [
+        "daily_daily37_difficulty2-5",
+        "daily_daily37_difficulty2-4",
+        "daily_daily37_difficulty2-3",
+        "daily_daily37_difficulty2-2",
+        "daily_daily37_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 342
+    },
+    {
+      "key": "285",
+      "source": "campaign",
+      "originalIndex": 285,
+      "seeds": [
+        "v3magicsort_v3magicsort138_difficulty2-4",
+        "v3magicsort_v3magicsort138_difficulty2-5",
+        "v3magicsort_v3magicsort138_difficulty2-3",
+        "v3magicsort_v3magicsort138_difficulty2-1",
+        "v3magicsort_v3magicsort138_difficulty2-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 32,
+      "colours": 8,
+      "difficulty": 0.2193,
+      "number": 343
+    },
+    {
+      "key": "286",
+      "source": "campaign",
+      "originalIndex": 286,
+      "seeds": [
+        "v3magicsort_v3magicsort176_difficulty3-4",
+        "v3magicsort_v3magicsort176_difficulty4-5",
+        "v3magicsort_v3magicsort176_difficulty4-1",
+        "v3magicsort_v3magicsort176_difficulty3-3",
+        "v3magicsort_v3magicsort176_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 344
+    },
+    {
+      "key": "287",
+      "source": "campaign",
+      "originalIndex": 287,
+      "seeds": [
+        "paywallms_paywallms177_difficulty2-10",
+        "paywallms_paywallms177_difficulty2-9",
+        "paywallms_paywallms177_difficulty2-8",
+        "paywallms_paywallms177_difficulty1-7",
+        "paywallms_paywallms177_difficulty2-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 345
+    },
+    {
+      "key": "288",
+      "source": "campaign",
+      "originalIndex": 288,
+      "seeds": [
+        "v3magicsort_v3magicsort178_difficulty2-5",
+        "v3magicsort_v3magicsort178_difficulty3-3",
+        "v3magicsort_v3magicsort178_difficulty2-4",
+        "v3magicsort_v3magicsort178_difficulty2-1",
+        "v3magicsort_v3magicsort178_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 36,
+      "colours": 9,
+      "difficulty": 0.4211,
+      "number": 346
+    },
+    {
+      "key": "289",
+      "source": "campaign",
+      "originalIndex": 289,
+      "seeds": [
+        "paywallms_paywallms179_difficulty5-5",
+        "paywallms_paywallms179_difficulty5-4",
+        "paywallms_paywallms179_difficulty5-3",
+        "paywallms_paywallms179_difficulty5-2",
+        "paywallms_paywallms179_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 347
+    },
+    {
+      "key": "c30",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 30",
+      "seeds": [
+        "daily_daily26_difficulty4-5",
+        "daily_daily26_difficulty4-4",
+        "daily_daily26_difficulty4-3",
+        "daily_daily26_difficulty5-2",
+        "daily_daily26_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 348
+    },
+    {
+      "key": "290",
+      "source": "campaign",
+      "originalIndex": 290,
+      "seeds": [
+        "v3magicsort_v3magicsort190_difficulty2-5",
+        "v3magicsort_v3magicsort190_difficulty2-4",
+        "v3magicsort_v3magicsort190_difficulty4-3",
+        "v3magicsort_v3magicsort190_difficulty4-2",
+        "v3magicsort_v3magicsort190_difficulty3-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 349
+    },
+    {
+      "key": "291",
+      "source": "campaign",
+      "originalIndex": 291,
+      "seeds": [
+        "v3magicsort_v3magicsort191_difficulty4-4",
+        "v3magicsort_v3magicsort191_difficulty2-5",
+        "v3magicsort_v3magicsort191_difficulty2-2",
+        "v3magicsort_v3magicsort191_difficulty4-3",
+        "v3magicsort_v3magicsort191_difficulty4-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 350
+    },
+    {
+      "key": "292",
+      "source": "campaign",
+      "originalIndex": 292,
+      "seeds": [
+        "paywallms_paywallms192_difficulty1-10",
+        "paywallms_paywallms192_difficulty2-9",
+        "paywallms_paywallms192_difficulty1-8",
+        "paywallms_paywallms192_difficulty1-7",
+        "paywallms_paywallms192_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 48,
+      "colours": 12,
+      "difficulty": 0.9225,
+      "number": 351
+    },
+    {
+      "key": "293",
+      "source": "campaign",
+      "originalIndex": 293,
+      "seeds": [
+        "paywallms_paywallms193_difficulty2-5",
+        "paywallms_paywallms193_difficulty2-4",
+        "paywallms_paywallms193_difficulty2-3",
+        "paywallms_paywallms193_difficulty2-2",
+        "paywallms_paywallms193_difficulty2-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 352
+    },
+    {
+      "key": "294",
+      "source": "campaign",
+      "originalIndex": 294,
+      "seeds": [
+        "v3magicsort_v3magicsort194_difficulty5-4",
+        "v3magicsort_v3magicsort194_difficulty5-5",
+        "v3magicsort_v3magicsort194_difficulty5-2",
+        "v3magicsort_v3magicsort194_difficulty5-1",
+        "v3magicsort_v3magicsort194_difficulty5-3"
+      ],
+      "isHard": true,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 353
+    },
+    {
+      "key": "c31",
+      "source": "daily",
+      "dailyLabel": "Daily (current month) day 31",
+      "seeds": [
+        "daily_daily46_difficulty4-5",
+        "daily_daily46_difficulty4-4",
+        "daily_daily46_difficulty4-3",
+        "daily_daily46_difficulty5-2",
+        "daily_daily46_difficulty5-1"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "isDailyTutorial": false,
+      "size": 60,
+      "colours": 5,
+      "difficulty": 0.5559,
+      "number": 354
+    },
+    {
+      "key": "295",
+      "source": "campaign",
+      "originalIndex": 295,
+      "seeds": [
+        "v3magicsort_v3magicsort185_difficulty2-4",
+        "v3magicsort_v3magicsort185_difficulty3-5",
+        "v3magicsort_v3magicsort185_difficulty4-1",
+        "v3magicsort_v3magicsort185_difficulty3-2",
+        "v3magicsort_v3magicsort185_difficulty3-3"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 355
+    },
+    {
+      "key": "296",
+      "source": "campaign",
+      "originalIndex": 296,
+      "seeds": [
+        "v3magicsort_v3magicsort186_difficulty4-4",
+        "v3magicsort_v3magicsort186_difficulty2-5",
+        "v3magicsort_v3magicsort186_difficulty4-1",
+        "v3magicsort_v3magicsort186_difficulty3-3",
+        "v3magicsort_v3magicsort186_difficulty3-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 356
+    },
+    {
+      "key": "297",
+      "source": "campaign",
+      "originalIndex": 297,
+      "seeds": [
+        "paywallms_paywallms187_difficulty1-10",
+        "paywallms_paywallms187_difficulty1-9",
+        "paywallms_paywallms187_difficulty1-8",
+        "paywallms_paywallms187_difficulty1-7",
+        "paywallms_paywallms187_difficulty1-6"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 357
+    },
+    {
+      "key": "298",
+      "source": "campaign",
+      "originalIndex": 298,
+      "seeds": [
+        "v3magicsort_v3magicsort188_difficulty2-4",
+        "v3magicsort_v3magicsort188_difficulty3-3",
+        "v3magicsort_v3magicsort188_difficulty4-5",
+        "v3magicsort_v3magicsort188_difficulty4-1",
+        "v3magicsort_v3magicsort188_difficulty4-2"
+      ],
+      "isHard": false,
+      "isSuperHard": false,
+      "isTutorial": false,
+      "size": 44,
+      "colours": 11,
+      "difficulty": 0.8226,
+      "number": 358
+    },
+    {
+      "key": "299",
+      "source": "campaign",
+      "originalIndex": 299,
+      "seeds": [
+        "paywallms_paywallms99_difficulty5-34",
+        "paywallms_paywallms99_difficulty5-33",
+        "paywallms_paywallms99_difficulty5-32",
+        "paywallms_paywallms99_difficulty5-31",
+        "paywallms_paywallms99_difficulty5-25"
+      ],
+      "isHard": false,
+      "isSuperHard": true,
+      "isTutorial": false,
+      "size": 40,
+      "colours": 10,
+      "difficulty": 0.6522,
+      "number": 359
+    }
+  ]
+}

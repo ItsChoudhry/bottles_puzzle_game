@@ -1,0 +1,18 @@
+{
+  "name": "Bottles",
+  "short_name": "Bottles",
+  "description": "Cosy magical apothecary liquid-sorting puzzle",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14101D",
+  "theme_color": "#14101D",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

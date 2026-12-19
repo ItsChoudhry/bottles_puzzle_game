@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#181221"/>
+  <circle cx="32" cy="34" r="24" fill="#2A1F33"/>
+  <!-- Cork -->
+  <rect x="25" y="9" width="14" height="7" rx="2.5" fill="#C28E5C" stroke="#241A29" stroke-width="2"/>
+  <path d="M27 11.5h6" stroke="#E3B685" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Bottle Silhouette -->
+  <path d="M24 16h16l-1.5 5.5C43 24 47 29.5 47 37c0 10-5.8 17-15 17s-15-7-15-17c0-7.5 4-13 8.5-15.5L24 16z" fill="#3B314D" fill-opacity="0.45" stroke="#FFF3DC" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Liquid Strata -->
+  <clipPath id="vialClip">
+    <path d="M25.5 18h13l-1.3 4.8C41.4 25 45 30 45 37c0 8.5-4.9 15-13 15s-13-6.5-13-15c0-7 3.6-12 7.8-14.2L25.5 18z"/>
+  </clipPath>
+  <g clip-path="url(#vialClip)">
+    <rect x="17" y="42" width="30" height="12" fill="#36C4FA"/>
+    <rect x="17" y="34" width="30" height="8" fill="#C475FF"/>
+    <rect x="17" y="27" width="30" height="7" fill="#FFE648"/>
+    <ellipse cx="32" cy="27" rx="11" ry="2.2" fill="#FFF394"/>
+  </g>
+  <!-- Glass Highlight -->
+  <path d="M23 28c-2 3.2-2.6 7-2.2 12" stroke="#FFE8B8" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Lip -->
+  <rect x="22" y="14.5" width="20" height="3.5" rx="1.75" fill="#F7EFE2" fill-opacity="0.3" stroke="#FFF3DC" stroke-width="1.8"/>
+</svg>

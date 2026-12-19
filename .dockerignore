@@ -1,0 +1,30 @@
+# Git & local-only files
+.git/
+deferred-levels/
+reference/
+data/extracted/
+data/runtime/
+*.xapk
+docs/
+AGENTS.md
+MASTER_PROMPT.md
+RELEASE_1_1.md
+
+# Local build & analysis artifacts
+target/
+node_modules/
+web/node_modules/
+web/dist/
+web/src/wasm-pkg/
+web/tsconfig.tsbuildinfo
+scripts/
+tools/
+
+# SQLite runtime files & env
+*.db
+*.db-wal
+*.db-shm
+.env
+
+# OS noise
+.DS_Store

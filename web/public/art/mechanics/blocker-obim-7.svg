@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 196" preserveAspectRatio="none" fill="none">
+  <path d="M20 14L29 19L41 12L54 20L66 13L68 29C78 35 84 47 84 64V179C84 189.5 73.5 194 44 194C14.5 194 4 189.5 4 179V64C4 47 10 35 20 29Z" fill="#DCD0BC" />
+  <path d="M21 15L29 20L31 30C22 36 19 47 19 63V191C10.5 189 6.5 185 6.5 178V64C6.5 47 12 36 21 30Z" fill="#FBF5EA" fill-opacity="0.78" />
+  <path d="M65 14L67 30C76 36 81.5 47 81.5 64V178C81.5 185 77 189.5 67 191.5V62C67 46 64 36 57 30L56 20Z" fill="#9C8E7B" fill-opacity="0.58" />
+  <path d="M6 174C16 183 72 183 82 174L83 181C80 190 70 193.5 44 193.5C18 193.5 8 190 5 181Z" fill="#7E705F" fill-opacity="0.42" />
+  <path d="M18 35C34 40 54 38 70 32L71 42C54 48 34 50 17 44Z" fill="#7A6C5B" fill-opacity="0.34" />
+  <path d="M18 31C34 36 54 34 69 28L70 36C54 42 34 44 18 38Z" fill="#EFE6D6" />
+  <path d="M4.5 69C28 59 58 65 83.5 53V64C58 76 28 70 4.5 80Z" fill="#7A6C5B" fill-opacity="0.32" />
+  <path d="M4.5 64C28 54 58 60 83.5 48V57C58 69 28 63 4.5 73Z" fill="#EFE6D6" />
+  <path d="M4.5 112C30 122 58 113 83.5 125V135C58 123 30 132 4.5 122Z" fill="#7A6C5B" fill-opacity="0.32" />
+  <path d="M4.5 107C30 117 58 108 83.5 120V128C58 116 30 125 4.5 115Z" fill="#EFE6D6" />
+  <path d="M4.5 157C30 146 58 155 83.5 143V152C58 164 30 155 4.5 166Z" fill="#7A6C5B" fill-opacity="0.3" />
+  <path d="M4.5 153C30 142 58 151 83.5 139V146C58 158 30 149 4.5 160Z" fill="#E8DEC9" />
+  <path d="M20 14L29 19L41 12L54 20L66 13" stroke="#FFF9EE" stroke-width="2" stroke-opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M20 14L29 19L41 12L54 20L66 13L68 29C78 35 84 47 84 64V179C84 189.5 73.5 194 44 194C14.5 194 4 189.5 4 179V64C4 47 10 35 20 29Z" stroke="#241A29" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18 37C34 43 54 41 70 35M5 72C28 62 58 68 83 56M5 114C30 124 58 115 83 127M5 159C30 148 58 157 83 145" stroke="#241A29" stroke-width="1.6" stroke-opacity="0.62" stroke-linecap="round" />
+  <path d="M35 62L43 78L33 93L41 106M57 115L48 133L56 148M22 152L30 168L24 183M42 15L45 28" stroke="#FAF3E7" stroke-width="1.5" stroke-opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M34 61L42 77L32 92L40 105M56 114L47 132L55 147M21 151L29 167L23 182M41 14L44 27" stroke="#241A29" stroke-width="2.1" stroke-opacity="0.82" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="59" cy="83" r="2.2" fill="#7E705F" fill-opacity="0.7" />
+  <circle cx="24" cy="131" r="1.9" fill="#FAF3E7" fill-opacity="0.75" />
+  <path d="M4.5 91L1 100L4.5 109M83.5 91L87 100L83.5 109" stroke="#D6A85E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
