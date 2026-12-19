@@ -752,6 +752,7 @@ fn mime_for_path(path: &StdPath) -> Option<&'static str> {
         "json" => Some("application/json; charset=utf-8"),
         "webmanifest" => Some("application/manifest+json; charset=utf-8"),
         "ico" => Some("image/x-icon"),
+        "wav" => Some("audio/wav"),
         "txt" => Some("text/plain; charset=utf-8"),
         _ => None,
     }
@@ -775,11 +776,12 @@ async fn static_headers_middleware(
     let candidate = web_dir.join(&rel);
     let file_exists = candidate.is_file();
 
-    // Never fall back to index.html for missing static assets or level JSON files.
+    // Never fall back to index.html for missing static assets, audio, or level JSON files.
     if !file_exists
         && (path.starts_with("/assets/")
             || path.starts_with("/data/")
-            || path.starts_with("/art/"))
+            || path.starts_with("/art/")
+            || path.starts_with("/audio/"))
     {
         return (StatusCode::NOT_FOUND, "Not Found").into_response();
     }

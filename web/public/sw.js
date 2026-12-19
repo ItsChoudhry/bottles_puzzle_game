@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'bottles-v3';
+const CACHE_VERSION = 'bottles-v4';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
@@ -92,7 +92,14 @@ self.addEventListener('fetch', (event) => {
         return cached;
       }
       return fetch(request).then((response) => {
-        if (response.ok && response.type === 'basic') {
+        const contentType = response.headers.get('content-type') || '';
+        const isHtmlForAsset =
+          contentType.includes('text/html') &&
+          (url.pathname.startsWith('/audio/') ||
+            url.pathname.startsWith('/art/') ||
+            url.pathname.startsWith('/assets/') ||
+            url.pathname.startsWith('/data/'));
+        if (response.ok && response.type === 'basic' && !isHtmlForAsset) {
           const copy = response.clone();
           caches.open(CACHE_VERSION).then((cache) => cache.put(request, copy));
         }
