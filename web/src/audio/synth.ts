@@ -42,6 +42,35 @@ const POUR_CLIP_GROUPS: Record<PourTierKey, readonly string[]> = {
   n_long: ["n_long_6.wav", "n_long_7.wav", "n_long_8.wav"],
 };
 
+export type GameplaySfxKey =
+  | "select"
+  | "deselect"
+  | "invalid"
+  | "shuffle"
+  | "reveal"
+  | "bottle_cork"
+  | "bottle_filled"
+  | "curtain"
+  | "clay_break"
+  | "plaster_break"
+  | "obstacle_hit"
+  | "win";
+
+const GAMEPLAY_SFX_CLIPS: Record<GameplaySfxKey, { file: string; gain: number }> = {
+  select: { file: "select.wav", gain: 1.6 },
+  deselect: { file: "deselect.wav", gain: 1.6 },
+  invalid: { file: "invalid.wav", gain: 0.45 },
+  obstacle_hit: { file: "obstacle_hit.wav", gain: 0.5 },
+  curtain: { file: "curtain.wav", gain: 1.0 },
+  bottle_cork: { file: "bottle_cork.wav", gain: 0.95 },
+  shuffle: { file: "shuffle.wav", gain: 0.85 },
+  clay_break: { file: "clay_break.wav", gain: 0.85 },
+  plaster_break: { file: "plaster_break.wav", gain: 0.9 },
+  reveal: { file: "reveal.wav", gain: 0.75 },
+  bottle_filled: { file: "bottle_filled.wav", gain: 2.2 },
+  win: { file: "win.wav", gain: 0.8 },
+};
+
 function createEmptyPourPools(): Record<PourTierKey, AudioBuffer[]> {
   return {
     p_short: [],
@@ -132,6 +161,8 @@ export class SoundEngine {
   private pourPools: Record<PourTierKey, AudioBuffer[]> = createEmptyPourPools();
   private lastPourClipIdx: Partial<Record<PourTierKey, number>> = {};
   private pourBuffersPromise: Promise<void> | null = null;
+  private sfxBuffers: Partial<Record<GameplaySfxKey, AudioBuffer>> = {};
+  private sfxBuffersPromise: Promise<void> | null = null;
   private pourPreloadTimer: ReturnType<typeof setTimeout> | null = null;
 
   // Generative music scheduler state
@@ -248,8 +279,87 @@ export class SoundEngine {
       ) {
         return;
       }
+      void this.loadGameplaySfxBuffers();
       void this.loadPourBuffers();
     }, 800);
+  }
+
+  loadGameplaySfxBuffers(): Promise<void> {
+    if (this.sfxBuffersPromise) {
+      return this.sfxBuffersPromise;
+    }
+    if (
+      this.destroyed ||
+      !this.ctx ||
+      typeof fetch !== "function" ||
+      typeof this.ctx.decodeAudioData !== "function"
+    ) {
+      return Promise.resolve();
+    }
+
+    const ctx = this.ctx;
+    const entries = Object.entries(GAMEPLAY_SFX_CLIPS) as Array<
+      [GameplaySfxKey, { file: string; gain: number }]
+    >;
+
+    const BATCH_SIZE = 3;
+    this.sfxBuffersPromise = (async () => {
+      for (let i = 0; i < entries.length; i += BATCH_SIZE) {
+        if (this.destroyed || this.ctx !== ctx) return;
+        const batch = entries.slice(i, i + BATCH_SIZE);
+        await Promise.allSettled(
+          batch.map(async ([key, meta]) => {
+            try {
+              const res = await fetch(`/audio/sfx/${meta.file}`);
+              if (!res.ok) return;
+              const buf = await res.arrayBuffer();
+              if (this.destroyed || this.ctx !== ctx) return;
+              const decoded = await ctx.decodeAudioData(buf);
+              if (this.destroyed || this.ctx !== ctx || !decoded) return;
+              this.sfxBuffers[key] = decoded;
+            } catch {
+              // Silently ignore missing clips / decode errors; synth fallback remains active
+            }
+          }),
+        );
+        if (i + BATCH_SIZE < entries.length && !this.destroyed && this.ctx === ctx) {
+          await new Promise<void>((resolve) => setTimeout(resolve, 0));
+        }
+      }
+    })();
+
+    return this.sfxBuffersPromise;
+  }
+
+  private playSfxClip(
+    ctx: BaseAudioContext,
+    dest: AudioNode,
+    key: GameplaySfxKey,
+    startTime: number,
+    gainScale = 1,
+  ): boolean {
+    const buffer = this.sfxBuffers[key];
+    if (!buffer) return false;
+
+    const src = ctx.createBufferSource();
+    src.buffer = buffer;
+
+    const clipGain = ctx.createGain();
+    clipGain.gain.setValueAtTime(GAMEPLAY_SFX_CLIPS[key].gain * gainScale, startTime);
+    src.connect(clipGain);
+    clipGain.connect(dest);
+
+    src.onended = () => {
+      try {
+        src.disconnect();
+        clipGain.disconnect();
+      } catch {
+        // ignore
+      }
+    };
+
+    src.start(startTime);
+    return true;
   }
 
   loadPourBuffers(): Promise<void> {
@@ -343,6 +453,7 @@ export class SoundEngine {
     if (!out) return;
     const { ctx, dest } = out;
     const t = ctx.currentTime;
+    if (this.playSfxClip(ctx, dest, "select", t)) return;
 
     // Soft crystalline glass clink: pure fundamental + delicate high harmonic ping
     this.triggerTone(ctx, dest, {
@@ -370,6 +481,7 @@ export class SoundEngine {
     if (!out) return;
     const { ctx, dest } = out;
     const t = ctx.currentTime;
+    if (this.playSfxClip(ctx, dest, "deselect", t)) return;
 
     // Slightly lower, softer glass set-down tap
     this.triggerTone(ctx, dest, {
@@ -397,6 +509,7 @@ export class SoundEngine {
     if (!out) return;
     const { ctx, dest } = out;
     const t = ctx.currentTime;
+    if (this.playSfxClip(ctx, dest, "invalid", t)) return;
 
     // Muted low wooden thud
     const filter = ctx.createBiquadFilter();
@@ -528,15 +641,17 @@ export class SoundEngine {
         }
         case "ObstacleHit": {
           // Subtle tactile tap when a multi-hit obstacle takes a hit
-          this.triggerTone(ctx, dest, {
-            type: "triangle",
-            freqStart: 420,
-            freqEnd: 290,
-            startTime: baseTime + cascadeOffset,
-            attack: 0.003,
-            duration: 0.075,
-            gain: 0.1,
-          });
+          if (!this.playSfxClip(ctx, dest, "obstacle_hit", baseTime + cascadeOffset)) {
+            this.triggerTone(ctx, dest, {
+              type: "triangle",
+              freqStart: 420,
+              freqEnd: 290,
+              startTime: baseTime + cascadeOffset,
+              attack: 0.003,
+              duration: 0.075,
+              gain: 0.1,
+            });
+          }
           cascadeOffset += 0.05;
           break;
         }
@@ -579,6 +694,8 @@ export class SoundEngine {
     this.pourPools = createEmptyPourPools();
     this.lastPourClipIdx = {};
     this.pourBuffersPromise = null;
+    this.sfxBuffers = {};
+    this.sfxBuffersPromise = null;
 
     if (this.ctx) {
       const now = this.ctx.currentTime;
@@ -825,6 +942,8 @@ export class SoundEngine {
     dest: AudioNode,
     startTime: number,
   ): void {
+    if (this.playSfxClip(ctx, dest, "shuffle", startTime)) return;
+
     // 1. Liquid swirl swoosh (warm mid-band rise-and-settle)
     this.triggerFilteredNoise(ctx, dest, {
       filterType: "bandpass",
@@ -885,6 +1004,8 @@ export class SoundEngine {
   }
 
   private scheduleRevealAt(ctx: BaseAudioContext, dest: AudioNode, startTime: number): void {
+    if (this.playSfxClip(ctx, dest, "reveal", startTime)) return;
+
     // Airy shimmering chime
     const notes = [587.33, 880.0, 1318.51]; // D5, A5, E6
     notes.forEach((freq, idx) => {
@@ -912,6 +1033,10 @@ export class SoundEngine {
   }
 
   private scheduleBottleCompleteAt(ctx: BaseAudioContext, dest: AudioNode, startTime: number): void {
+    const playedCork = this.playSfxClip(ctx, dest, "bottle_cork", startTime);
+    const playedFilled = this.playSfxClip(ctx, dest, "bottle_filled", startTime + 0.04);
+    if (playedCork || playedFilled) return;
+
     // Warm cork pop
     this.triggerTone(ctx, dest, {
       type: "sine",
@@ -968,6 +1093,7 @@ export class SoundEngine {
     const normalized = kind?.toLowerCase();
 
     if (normalized === "curtain" || normalized === "zip") {
+      if (this.playSfxClip(ctx, dest, "curtain", startTime)) return;
       // Crisp fabric-zipper slide + cloth whoosh + bright reveal chime
       // 1. Fabric rustle body
       this.triggerFilteredNoise(ctx, dest, {
@@ -1026,6 +1152,7 @@ export class SoundEngine {
     }
 
     if (normalized === "clay") {
+      if (this.playSfxClip(ctx, dest, "clay_break", startTime)) return;
       // Ceramic crack: crisp transient + hollow ceramic resonant pings
       this.triggerFilteredNoise(ctx, dest, {
         filterType: "bandpass",
@@ -1059,6 +1186,7 @@ export class SoundEngine {
     }
 
     if (normalized === "plaster") {
+      if (this.playSfxClip(ctx, dest, "plaster_break", startTime)) return;
       // Stony crumble: gritty low-mid bursts + falling pebble taps
       this.triggerFilteredNoise(ctx, dest, {
         filterType: "bandpass",
@@ -1108,6 +1236,8 @@ export class SoundEngine {
   }
 
   private scheduleWinAt(ctx: BaseAudioContext, dest: AudioNode, startTime: number): void {
+    if (this.playSfxClip(ctx, dest, "win", startTime)) return;
+
     // Warm celesta/harp arpeggio chord (C5 - E5 - G5 - B5 - D6 - G6)
     const arpeggio = [523.25, 659.25, 783.99, 987.77, 1174.66, 1567.98];
     arpeggio.forEach((freq, idx) => {

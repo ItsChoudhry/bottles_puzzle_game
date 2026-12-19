@@ -3,7 +3,6 @@ data/extracted/
 data/runtime/
 deferred-levels/
 reference/
-web/public/audio/
 *.xapk
 
 # Local-only tooling, QA scripts, and internal design notes

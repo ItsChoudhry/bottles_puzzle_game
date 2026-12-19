@@ -413,4 +413,69 @@ describe("SoundEngine", () => {
 
     engine.destroy();
   });
+
+  it("loads and plays gameplay SFX WAV clips with synth fallback", async () => {
+    const fetchedUrls: string[] = [];
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (input: string | URL) => {
+        const url = String(input);
+        fetchedUrls.push(url);
+        const bytes = new TextEncoder().encode(url);
+        return {
+          ok: true,
+          arrayBuffer: async () => bytes.buffer,
+        } as unknown as Response;
+      }),
+    );
+
+    const mock = createMockContext({ realtime: true, decodeTagFromBytes: true });
+    const engine = new SoundEngine(
+      { sfxEnabled: true, sfxVolume: 0.9, musicEnabled: false, musicVolume: 0 },
+      () => mock.ctx,
+    );
+
+    engine.unlock();
+    await engine.loadGameplaySfxBuffers();
+
+    expect(fetchedUrls.length).toBe(12);
+
+    engine.playSelect();
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/select.wav");
+
+    engine.playDeselect();
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/deselect.wav");
+
+    engine.playInvalid();
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/invalid.wav");
+
+    engine.playShuffle();
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/shuffle.wav");
+
+    engine.playReveal();
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/reveal.wav");
+
+    engine.playBottleComplete();
+    expect(mock.bufferSources.slice(-2).map((s) => s.buffer?.tag)).toEqual([
+      "/audio/sfx/bottle_cork.wav",
+      "/audio/sfx/bottle_filled.wav",
+    ]);
+
+    engine.playObstacleBreak("zip");
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/curtain.wav");
+
+    engine.playObstacleBreak("clay");
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/clay_break.wav");
+
+    engine.playObstacleBreak("plaster");
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/plaster_break.wav");
+
+    engine.playEvents([{ type: "ObstacleHit", bottle: 0, obstacleType: 6, kind: "Clay", remaining: 1 }]);
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/obstacle_hit.wav");
+
+    engine.playWin();
+    expect(mock.bufferSources.at(-1)?.buffer?.tag).toBe("/audio/sfx/win.wav");
+
+    engine.destroy();
+  });
 });
