@@ -1,5 +1,0 @@
-{$BOTTLES_DOMAIN:bottles.home.arpa} {
-	tls internal
-	encode zstd gzip
-	reverse_proxy bottles:8080
-}
