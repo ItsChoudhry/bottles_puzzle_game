@@ -1,9 +1,8 @@
 # Deploying Bottles on a VPS
 
-Single-command self-hosting (**Rust Axum server + SQLite + React/PixiJS/WASM PWA + Caddy auto-HTTPS**). Runs comfortably on a **$4–$6/mo Droplet** (512 MB–1 GB RAM) using the prebuilt image from GitHub Actions.
+Single-command self-hosting (**Rust Axum server + SQLite + React/PixiJS/WASM PWA**). Runs comfortably on a **$4–$6/mo Droplet** (512 MB–1 GB RAM) using the prebuilt image from GitHub Actions, either behind an existing reverse proxy (shared VPS) or with its own built-in Caddy HTTPS proxy.
 
 ## 1. On the VPS
-Point a domain `A` record at your VPS IP (ports **80** and **443** open), install Docker (`curl -fsSL https://get.docker.com | sh`), then clone the repository:
 
 ```bash
 git clone git@github.com:ItsChoudhry/bottles_puzzle_game.git bottles
@@ -11,22 +10,58 @@ cd bottles
 cp .env.example .env
 ```
 
-Edit `.env` and set your `DOMAIN`:
-```env
-DOMAIN=your-domain.com
-APP_IMAGE=ghcr.io/itschoudhry/bottles_puzzle_game:latest
-```
+### Option A — Shared VPS (another app already owns ports 80 / 443)
 
-Pull and start:
+1. Start Bottles (binds `127.0.0.1:8082` by default, no `:80`/`:443` conflict):
+   ```bash
+   docker compose pull && docker compose up -d
+   ```
+2. Point your existing reverse proxy at Bottles:
+   - **If your existing Caddy/Nginx runs directly on the host:** proxy to `127.0.0.1:8082`.
+   - **If your existing Caddy runs in Docker (e.g. another Compose project):**
+     Find its network name (`docker network ls`), then create a small `docker-compose.override.yml` in this folder so `bottles-app` always joins that network:
+     ```yaml
+     services:
+       app:
+         networks:
+           - default
+           - proxy
+
+     networks:
+       proxy:
+         external: true
+         name: <existing_caddy_network_name>
+     ```
+     Re-run `docker compose up -d`, and add this site block to your existing `Caddyfile` (then reload Caddy):
+     ```caddy
+     bottles.your-domain.com {
+         encode zstd gzip
+
+         header {
+             X-Content-Type-Options "nosniff"
+             X-Frame-Options "DENY"
+             Referrer-Policy "same-origin"
+             -Server
+         }
+
+         reverse_proxy bottles-app:8080 {
+             header_up X-Forwarded-Proto {scheme}
+             header_up X-Forwarded-Host {host}
+         }
+     }
+     ```
+
+### Option B — Dedicated VPS (nothing else on ports 80 / 443)
+
+Set `DOMAIN=your-domain.com` in `.env` and start with the built-in Caddy profile:
 ```bash
-docker compose pull && docker compose up -d
+docker compose --profile caddy pull && docker compose --profile caddy up -d
 ```
-
-*(If you prefer building locally on a 2 GB+ / ARM64 VPS instead of pulling, run `docker compose up -d --build`.)*
 
 Verify it's live:
 ```bash
-curl -s https://your-domain.com/api/v1/health
+curl -s http://127.0.0.1:8082/api/v1/health
+# or: curl -s https://your-domain.com/api/v1/health
 ```
 
 ## 2. How Players Save Progress

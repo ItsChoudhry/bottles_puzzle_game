@@ -34,8 +34,9 @@ web/src/wasm-pkg/
 *.db-wal
 *.db-shm
 
-# Local environment secrets
+# Local environment secrets & VPS compose overrides
 .env
+docker-compose.override.yml
 
 # OS / editor noise
 .DS_Store

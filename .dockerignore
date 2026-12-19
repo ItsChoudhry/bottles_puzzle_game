@@ -25,6 +25,7 @@ tools/
 *.db-wal
 *.db-shm
 .env
+docker-compose.override.yml
 
 # OS noise
 .DS_Store

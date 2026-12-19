@@ -49,13 +49,14 @@ Runs comfortably on a small VPS (512 MB–1 GB RAM) using the prebuilt image fro
    DOMAIN=bottles.example.com
    APP_IMAGE=ghcr.io/itschoudhry/bottles_puzzle_game:latest
    ```
-3. Pull and start the stack:
+3. Pull and start the app container (binds `127.0.0.1:8082` by default so it coexists cleanly with an existing reverse proxy on `:80`/`:443`):
    ```bash
    docker compose pull && docker compose up -d
    ```
+   *(On a dedicated single-app VPS with nothing else on `:80`/`:443`, start with the built-in Caddy HTTPS proxy instead: `docker compose --profile caddy up -d`.)*
 4. Verify the deployment:
    ```bash
-   curl -s https://bottles.example.com/api/v1/health
+   curl -s http://127.0.0.1:8082/api/v1/health
    ```
 
 ### Updating, PIN Resets & Backups

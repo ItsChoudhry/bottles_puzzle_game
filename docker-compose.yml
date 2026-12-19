@@ -4,6 +4,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    container_name: bottles-app
     restart: unless-stopped
     env_file:
       - path: .env
@@ -15,8 +16,8 @@ services:
       COOKIE_SECURE: auto
     volumes:
       - bottles_data:/data
-    expose:
-      - "8080"
+    ports:
+      - "${BIND_IP:-127.0.0.1}:${HOST_PORT:-8082}:8080"
     healthcheck:
       test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/api/v1/health"]
       interval: 30s
@@ -24,8 +25,12 @@ services:
       retries: 3
       start_period: 10s
 
+  # Optional built-in Caddy for a dedicated single-app VPS:
+  #   docker compose --profile caddy up -d
+  # Left off by default so Bottles runs cleanly alongside an existing reverse proxy on :80/:443.
   caddy:
     image: caddy:2-alpine
+    profiles: ["caddy"]
     restart: unless-stopped
     depends_on:
       app:
