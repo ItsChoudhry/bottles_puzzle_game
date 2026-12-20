@@ -30,51 +30,70 @@ function triggerRevealShimmer(ctx: MechanicEventContext): Promise<void> {
   cancelActiveReveal(bottleIndex);
 
   const container = ctx.getBottleContainer(bottleIndex) as
-    | (Container & { dims?: BottleDimensions })
+    | (Container & { dims?: BottleDimensions | null; bodyContainer?: Container })
     | undefined;
   const bounds = ctx.getBottleBounds(bottleIndex);
   const bottleState = ctx.gameState.bottles.find((b) => b.index === bottleIndex);
-  const dims = container?.dims;
+  const initialDims = container?.dims ?? null;
 
   const minSlot = cells.length > 0 ? Math.min(...cells) : 0;
   const maxSlot = cells.length > 0 ? Math.max(...cells) : 0;
 
-  let centerX: number;
-  let bandTopY: number;
-  let bandBottomY: number;
-  let bandWidth: number;
+  const useLocalBody = Boolean(container && initialDims);
+  const hostContainer = useLocalBody ? (container!.bodyContainer ?? container!) : ctx.vfx;
 
-  if (container && dims) {
-    centerX = container.x;
-    const bottomY = container.y - dims.innerBottomOffset;
-    bandTopY = bottomY - (maxSlot + 1) * dims.cellHeight;
-    bandBottomY = bottomY - minSlot * dims.cellHeight;
-    bandWidth = dims.innerWidth;
-  } else if (bounds) {
-    const cap = Math.max(1, bottleState?.capacity ?? 4);
-    const innerTop = bounds.y + bounds.height * 0.16;
-    const innerBottom = bounds.y + bounds.height * 0.94;
-    const cellH = (innerBottom - innerTop) / cap;
-    centerX = bounds.x + bounds.width * 0.5;
-    bandTopY = innerBottom - (maxSlot + 1) * cellH;
-    bandBottomY = innerBottom - minSlot * cellH;
-    bandWidth = bounds.width * 0.8;
-  } else {
+  const resolveBandGeometry = (): {
+    centerX: number;
+    bandTopY: number;
+    bandBottomY: number;
+    bandWidth: number;
+  } | null => {
+    if (useLocalBody && container) {
+      const dims = container.dims ?? initialDims;
+      if (!dims) return null;
+      const bottomY = -dims.innerBottomOffset;
+      return {
+        centerX: 0,
+        bandTopY: bottomY - (maxSlot + 1) * dims.cellHeight,
+        bandBottomY: bottomY - minSlot * dims.cellHeight,
+        bandWidth: dims.innerWidth,
+      };
+    }
+    if (bounds) {
+      const cap = Math.max(1, bottleState?.capacity ?? 4);
+      const innerTop = bounds.y + bounds.height * 0.16;
+      const innerBottom = bounds.y + bounds.height * 0.94;
+      const cellH = (innerBottom - innerTop) / cap;
+      return {
+        centerX: bounds.x + bounds.width * 0.5,
+        bandTopY: innerBottom - (maxSlot + 1) * cellH,
+        bandBottomY: innerBottom - minSlot * cellH,
+        bandWidth: bounds.width * 0.8,
+      };
+    }
+    return null;
+  };
+
+  const initialGeom = resolveBandGeometry();
+  if (!initialGeom) {
     return Promise.resolve();
   }
 
-  const bandHeight = Math.max(6, bandBottomY - bandTopY);
-  const halfW = bandWidth * 0.5;
   const pal = getPaletteEntry(color);
 
-  ctx.vfx.spawnPourRipple(centerX, bandTopY, color, bandWidth);
+  // Only spawn a static world-space ripple in the fallback bounds-only path.
+  // When attached to the bottle body container, we draw the ripple in local space
+  // so it stays locked to the bottle while tilted and returning from a pour.
+  if (!useLocalBody) {
+    ctx.vfx.spawnPourRipple(initialGeom.centerX, initialGeom.bandTopY, color, initialGeom.bandWidth);
+  }
 
   if (typeof requestAnimationFrame !== 'function') {
     return Promise.resolve();
   }
 
   const g = new Graphics();
-  ctx.vfx.addChild(g);
+  hostContainer.addChild(g);
 
   const durationMs = ctx.reducedMotion ? REDUCED_MOTION_DURATION_MS : REVEAL_DURATION_MS;
   let startTime: number | null = null;
@@ -103,12 +122,28 @@ function triggerRevealShimmer(ctx: MechanicEventContext): Promise<void> {
 
     activeRevealCleanups.set(bottleIndex, cleanup);
 
+    const isDetached = () =>
+      disposed ||
+      g.destroyed ||
+      !g.parent ||
+      !ctx.vfx.parent ||
+      (useLocalBody && (!container || !container.parent));
+
     const drawFrame = (t: number) => {
-      if (disposed || g.destroyed || !g.parent || !ctx.vfx.parent) {
+      if (isDetached()) {
         cleanup();
         return;
       }
 
+      const geom = resolveBandGeometry();
+      if (!geom) {
+        cleanup();
+        return;
+      }
+
+      const { centerX, bandTopY, bandBottomY, bandWidth } = geom;
+      const bandHeight = Math.max(6, bandBottomY - bandTopY);
+      const halfW = bandWidth * 0.5;
       const pulse = Math.sin(t * Math.PI);
       const dissolve = 1 - t;
       g.clear();
@@ -148,10 +183,24 @@ function triggerRevealShimmer(ctx: MechanicEventContext): Promise<void> {
         color: t < 0.5 ? THEME.lighting.keyColor : pal.highlightNum,
         alpha: 0.85 * dissolve,
       });
+
+      // Bottle-local surface reveal ripple so it follows tilt/return without detaching
+      if (useLocalBody) {
+        const rippleT = Math.min(1, t / 0.88);
+        if (rippleT < 1) {
+          const eased = 1 - (1 - rippleT) * (1 - rippleT);
+          const rad = Math.max(2, Math.max(10, bandWidth * 0.46) * eased);
+          g.ellipse(centerX, bandTopY, rad, rad * 0.48).stroke({
+            width: Math.max(1, 2.6 * (1 - rippleT)),
+            color: pal.highlightNum,
+            alpha: 0.75 * (1 - rippleT),
+          });
+        }
+      }
     };
 
     const step = (now: number) => {
-      if (disposed || g.destroyed || !g.parent || !ctx.vfx.parent) {
+      if (isDetached()) {
         cleanup();
         return;
       }
